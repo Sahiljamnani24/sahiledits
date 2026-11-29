@@ -540,6 +540,18 @@
         "I will answer myself",
         "Draft a reply for me"
       ]
+    },
+    {
+      "id": "q4euoyk",
+      "kind": "choice",
+      "question": "fenti Marketing (@fentimarketing) answered your free-reel DM: \"Hi whatif_im_sj, thanks for contacting us. 👋 We've received your message and appreciate you getting in touch. If you haven't already, please\" (1h ago)",
+      "context": "",
+      "from": "dm-daily",
+      "time": "2026-11-29T21:12:27+05:30",
+      "options": [
+        "I will answer myself",
+        "Draft a reply for me"
+      ]
     }
   ]
 }
