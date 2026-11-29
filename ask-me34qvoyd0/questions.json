@@ -528,6 +528,18 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qloy2ev",
+      "kind": "choice",
+      "question": "Ingrowth Marketing Agency (@ingrowth.official) answered your free-reel DM: \"Hi, thanks for contacting us. We've received your message and appreciate you reaching out.\" (21m ago)",
+      "context": "",
+      "from": "dm-daily",
+      "time": "2026-11-29T21:12:23+05:30",
+      "options": [
+        "I will answer myself",
+        "Draft a reply for me"
+      ]
     }
   ]
 }
