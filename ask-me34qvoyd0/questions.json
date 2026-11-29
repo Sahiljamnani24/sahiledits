@@ -551,7 +551,12 @@
       "options": [
         "I will answer myself",
         "Draft a reply for me"
-      ]
+      ],
+      "answered": {
+        "answer": "Draft a reply for me",
+        "text": "",
+        "time": "2026-11-29T17:18:56.680Z"
+      }
     }
   ]
 }
