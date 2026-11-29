@@ -515,6 +515,19 @@
         "Yes, send",
         "No, skip today"
       ]
+    },
+    {
+      "id": "qedy2z1",
+      "kind": "ok",
+      "question": "Test this new LinkedIn DM next to the old one?",
+      "context": "The learning system wrote it from this week's lessons. Changed: Reframed the ask from a generic client reel to an overflow client reel delivered in 48 hours",
+      "from": "outreach-learn",
+      "time": "2026-11-29T21:02:11+05:30",
+      "body": "Hi {first}, can I edit one overflow client reel free in 48 hours? If you don't like it, I'll pay you for your time.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
