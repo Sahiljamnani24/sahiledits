@@ -501,7 +501,12 @@
       "options": [
         "I will answer myself",
         "Draft a reply for me"
-      ]
+      ],
+      "answered": {
+        "answer": "Draft a reply for me",
+        "text": "",
+        "time": "2026-11-29T17:19:16.692Z"
+      }
     },
     {
       "id": "qlndxib",
@@ -514,7 +519,12 @@
       "options": [
         "Yes, send",
         "No, skip today"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, send",
+        "text": "",
+        "time": "2026-11-29T17:19:12.283Z"
+      }
     },
     {
       "id": "qedy2z1",
@@ -527,7 +537,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, send it",
+        "text": "",
+        "time": "2026-11-29T17:19:07.904Z"
+      }
     },
     {
       "id": "qloy2ev",
@@ -539,7 +554,12 @@
       "options": [
         "I will answer myself",
         "Draft a reply for me"
-      ]
+      ],
+      "answered": {
+        "answer": "Draft a reply for me",
+        "text": "",
+        "time": "2026-11-29T17:19:04.130Z"
+      }
     },
     {
       "id": "q4euoyk",
