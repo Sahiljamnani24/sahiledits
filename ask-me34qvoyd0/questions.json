@@ -502,6 +502,19 @@
         "I will answer myself",
         "Draft a reply for me"
       ]
+    },
+    {
+      "id": "qlndxib",
+      "kind": "ok",
+      "question": "Send these 15 DMs from SJ tonight?",
+      "context": "Yesterday: 14 sent, 1 skipped. White-label free-edit DM to small agencies (25 Nov).",
+      "from": "dm-daily",
+      "time": "2026-11-29T08:01:13+05:30",
+      "body": "15 new people for today. Same message to everyone:\n\n\"Need an extra editor when client reels pile up? I'll edit one for you free, under your name. If you don't like it, I'll pay you for your time.\"\n\n1. @shespeakssocials | UK | 1.4K followers | about 1 reels a week, last post 2 days ago | social media and content marketing agency\n2. @willowandblake | Australia | 23K followers | about 2 reels a week, last post yesterday | creative brand and advertising studio\n3. @huckagency | UK | 1.5K followers | about 1 reels a week, last post yesterday | hotel and hospitality marketing agency\n4. @prospamedia | UK | 4.7K followers | about 1 reels a week, last post yesterday | ecommerce UGC and ad creative agency\n5. @page_clarkk | Canada | 1.8K followers | about 2 reels a week, last post yesterday | freelance social media manager and content\n6. @socialawakendubai | UAE | 2.8K followers | about 2 reels a week, last post yesterday | social media and content agency\n7. @fentimarketing | UK | 927 followers | about 1 reels a week, last post yesterday | creative and digital marketing agency\n8. @snapnow.ae | UAE | 769 followers | about 2 reels a week, last post 12 days ago | commercial video and content production agency\n9. @burgs_digital | NZ | 1.5K followers | about 1 reels a week, last post 3 days ago | short form video and marketing agency\n10. @bettercollectiveagency | Australia | 5.9K followers | about 1 reels a week, last post yesterday | marketing agency and social strategy\n11. @socialandstaple | Australia | 12K followers | about 1 reels a week, last post 3 days ago | digital marketing and creative agency\n12. @opticmedialondon | UK | 3.3K followers | about 1 reels a week, last post 8 days ago | property photography and video production\n13. @shadowpropertymedia | UK | 1.7K followers | about 1 reels a week, last post 5 days ago | property media and video production\n14. @ingrowth.official | UK | 316 followers | about 1 reels a week, last post 3 days ago | digital marketing content and social media\n15. @clockwork_marketing | UK | 827 followers | about 1 reels a week, last post 2 days ago | hospitality marketing and creative agency\n\nSent from SJ tonight, 19:00 to 23:30, 3 to 5 minutes apart.\nNo need to tap: if you don't answer, they go out by themselves. Tap \"No, skip today\" to stop them, or type a note to hold them.\nStops by itself if Instagram shows any warning.",
+      "options": [
+        "Yes, send",
+        "No, skip today"
+      ]
     }
   ]
 }
