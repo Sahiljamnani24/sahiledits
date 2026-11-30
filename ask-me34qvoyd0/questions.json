@@ -589,7 +589,12 @@
       "options": [
         "Yes, send",
         "No, skip today"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, send",
+        "text": "",
+        "time": "2026-11-30T07:25:01.676Z"
+      }
     },
     {
       "id": "qiolicf",
