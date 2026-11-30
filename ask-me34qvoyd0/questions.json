@@ -590,6 +590,19 @@
         "Yes, send",
         "No, skip today"
       ]
+    },
+    {
+      "id": "qiolicf",
+      "kind": "choice",
+      "question": "Reel 2: AI B-roll needs Google Flow in your Chrome (my free image key is dead). When can I open it?",
+      "context": "8 shots: family moving in, school bus, row villas, neighbour's underwear, pool party, veranda, garden dinner, cookie cutter. ~200 of 1,050 credits.",
+      "from": "TPB reel 2",
+      "time": "2026-11-30T12:51:05+05:30",
+      "options": [
+        "Now, own window, OK",
+        "Only when I'm away 3+ min",
+        "After office hours"
+      ]
     }
   ]
 }
