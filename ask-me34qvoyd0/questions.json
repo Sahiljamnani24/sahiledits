@@ -602,7 +602,12 @@
         "Now, own window, OK",
         "Only when I'm away 3+ min",
         "After office hours"
-      ]
+      ],
+      "answered": {
+        "answer": "Now, own window, OK",
+        "text": "",
+        "time": "2026-11-30T07:24:53.173Z"
+      }
     }
   ]
 }
