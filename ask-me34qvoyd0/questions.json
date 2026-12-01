@@ -631,6 +631,18 @@
         "text": "",
         "time": "2026-12-01T05:09:25.853Z"
       }
+    },
+    {
+      "id": "q96etnu",
+      "kind": "choice",
+      "question": "Studio Lolita | Freelance Digital Marketing (@studiololita.be) answered your free-reel DM: \"Niiice, but most of my clients are Dutch / French and need native orrrr English subtitles Is that also a possibility?\" (53m ago)",
+      "context": "",
+      "from": "dm-daily",
+      "time": "2026-12-01T15:24:54+05:30",
+      "options": [
+        "I will answer myself",
+        "Draft a reply for me"
+      ]
     }
   ]
 }
