@@ -759,6 +759,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "q7iqu00",
+      "kind": "ok",
+      "question": "Paras T2 Retreats: OK with these 4 new B-roll shots?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T18:45:12+05:30",
+      "body": "T2 \"Retreats are not only for broken people\": new B-roll check. 4 spots changed.\nBefore, all 4 were the same man standing at the sea.\n\nCHANGED\n2. (14.7 s) \"Chikmagalur drive\": dog walk -> back to Paras talking. No shot really shows a drive, so his face carries it.\n4. (22.8 s) \"try to do less\": man at sea -> a cat fast asleep.\n6. (29.2 s) \"jab tak experience na ho\": man at sea -> guests sharing chai in the tall grass.\n8. (34.2 s, end) \"kya kar rahe hain\": man at sea at sunset -> the group sitting on the hill above the sea, doing nothing.\n\nKEPT\n1, 3, 5, 7. Paras talking (one take, so no hidden joins).\n\nWatch the 4 changed spots (14 s): https://drive.google.com/open?id=1YllEG6MbdQyr2REQmLRlW_IAHUcMl2vG\n\nAfter your OK: subtitles in style I. Nothing goes to Paras before you see it.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
