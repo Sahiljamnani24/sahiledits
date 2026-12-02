@@ -784,7 +784,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "other",
+        "text": "Don't send price and price is to low anyway this is not price i want to charge, write something different",
+        "time": "2026-12-02T13:56:57.836Z"
+      }
     }
   ]
 }
