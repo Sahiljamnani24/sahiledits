@@ -733,6 +733,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qslrqv7",
+      "kind": "ok",
+      "question": "#3 Paras Pundir (@iamparaspundir) wrote on Instagram: \"[a reel from @projectxalliance] I want to do this with beach or sea behind\". Send this reply from SJ? (this one needs your call)",
+      "context": "",
+      "from": "ig-replies",
+      "time": "2026-12-02T18:39:53+05:30",
+      "body": "Ok, I'll try it with the beach behind and send it to you.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
