@@ -707,6 +707,19 @@
         "text": "",
         "time": "2026-12-02T12:48:52.581Z"
       }
+    },
+    {
+      "id": "qirlsi3",
+      "kind": "choice",
+      "question": "Paras reel 'Why men don't come' is 107 s. Cut it shorter? (only whole sentences drop, his words stay intact)",
+      "context": "60 s drops: 'So through Swakaash I have been hosting... it's mostly women' (repeats the hook), 'Okay I'll speak for my own society, Indian men... what that does to men's heart', and 'Don't get me wrong... 3am... what to do with that'. 78 s keeps the Indian-men part. Flow at 60 s: hook -> men don't feel things / joke / looks weak, isn't it? -> So if you're a man watching this... freedom.",
+      "from": "paras-reels",
+      "time": "2026-12-02T18:21:57+05:30",
+      "options": [
+        "60 s: drop 3 parts",
+        "78 s: drop 2 parts",
+        "Keep full 107 s"
+      ]
     }
   ]
 }
