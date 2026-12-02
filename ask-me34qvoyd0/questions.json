@@ -965,7 +965,12 @@
         "A: writing shot 1.5 s + long sunset fade",
         "B: her voice over writing shot + stay on her laugh",
         "C: soft fade-in + closing apricity line"
-      ]
+      ],
+      "answered": {
+        "answer": "C: soft fade-in + closing apricity line",
+        "text": "",
+        "time": "2026-12-02T16:41:46.478Z"
+      }
     }
   ]
 }
