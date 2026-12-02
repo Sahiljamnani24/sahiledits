@@ -923,6 +923,19 @@
         "text": "",
         "time": "2026-12-02T14:07:27.290Z"
       }
+    },
+    {
+      "id": "qkqrtww",
+      "kind": "ok",
+      "question": "#6 Studio Lolita | Freelance Digital Marketing (@studiololita.be) wrote on Instagram: \"this is what i got: examples, no text on screen, sound fx, not too flashy, all content (we.tl link). what are your prices after the first free trial?\". Send this reply from SJ?",
+      "context": "",
+      "from": "ig-replies",
+      "time": "2026-12-02T19:40:21+05:30",
+      "body": "Hi Lola, I've started on your showreel. I'll keep it clean, with sound fx and no text, and send it over by Friday.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
