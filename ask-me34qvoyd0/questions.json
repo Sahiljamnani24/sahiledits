@@ -865,6 +865,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qcew7rw",
+      "kind": "ok",
+      "question": "Paras Z2 Zid: OK with new end shot + title look?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T19:36:48+05:30",
+      "body": "Z2 \"Zid hai toh hai\": your 29 Nov cut is kept. Only 3 things change.\n\n1. End shot (1:29): grey sea -> the moon over trees in a pink sky, under the end card.\n   Note: L1's new end shot is also a moon with a bird (blue sky). Different reels, but say if you want another one here.\n2. The typewriter poem card at 0:34 -> the Glimpse title look (small \"A POEM BY PARAS\", big gold serif \"Zid hai toh hai\", \"MARCH 2023\").\n3. Typewriter captions -> subtitles in style I. End card = the Glimpse v10 one (\"Slow Live with Paras / Take a break before life breaks you\").\n\nWatch the new end shot: https://drive.google.com/open?id=1eO3zY-DptWrkPAJkX2Lb9vL8dEB_6LC9\n\nNext: I render it with subtitles and cards for you to see.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
