@@ -813,6 +813,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qvm4jbv",
+      "kind": "ok",
+      "question": "Paras T1 What Slow Live is: OK with these 9 new B-roll shots?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T19:36:27+05:30",
+      "body": "T1 \"What Slow Live really is\": new B-roll check. 9 shots changed. Paras talking stays as it was.\n\nCHANGED\n1. (0:00) \"they think this is yoga\": yoga outside -> guests in yoga poses in the yoga room.\n3. (0:08) \"meditation toh main karta nahi\": woman meditating -> two men meditating on the veranda.\n5. (0:15) \"aap aate ho\": trees -> a small group walking together into the green.\n7. (0:21) \"connection build ho\": people at the lunch table -> Paras and guests talking at the garden table.\n9. (0:26) \"rest is the core thing\": woman reading -> a guest lying flat, fully resting.\n11. (0:40) \"yoga karega\": man stretching -> a guest stretching her arms in the yoga room.\n12. (0:41) \"das baje breakfast\": cook smiling -> fruit on the breakfast table.\n13. (0:44) \"journaling karenge\": one woman writing -> two people journaling on the veranda.\n15. (0:56, end) \"free flowing\": man at the sea -> guests walking up the open green hill.\n\nKEPT\n2, 4, 6, 8, 10, 14. Paras talking.\n\nWatch the 9 changed spots: https://drive.google.com/open?id=1oe2xlrAqGUKzOGjjwrPmDrfGjXuB575v\n\nAfter your OK: subtitles in style I. Nothing goes to Paras before you see it.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
