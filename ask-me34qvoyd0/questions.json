@@ -976,6 +976,53 @@
         "text": "",
         "time": "2026-12-02T16:41:46.478Z"
       }
+    },
+    {
+      "id": "qvcvz4w",
+      "kind": "pick",
+      "question": "Lola hero: which music? (all free, allowed on her website)",
+      "context": "30 s each. Starts muffled 4 s, then opens, like her references. Tap 'other' to say: research more.",
+      "from": "Studio Lolita",
+      "time": "2026-12-02T22:46:08+05:30",
+      "items": [
+        {
+          "type": "video",
+          "url": "m/qvcvz4w/1.mp4",
+          "poster": "m/qvcvz4w/1.jpg",
+          "label": "1 French funk"
+        },
+        {
+          "type": "video",
+          "url": "m/qvcvz4w/2.mp4",
+          "poster": "m/qvcvz4w/2.jpg",
+          "label": "2 Dark electro"
+        },
+        {
+          "type": "video",
+          "url": "m/qvcvz4w/3.mp4",
+          "poster": "m/qvcvz4w/3.jpg",
+          "label": "3 Club electro"
+        },
+        {
+          "type": "video",
+          "url": "m/qvcvz4w/4.mp4",
+          "poster": "m/qvcvz4w/4.jpg",
+          "label": "4 Airy funk"
+        },
+        {
+          "type": "video",
+          "url": "m/qvcvz4w/5.mp4",
+          "poster": "m/qvcvz4w/5.jpg",
+          "label": "5 Brass funk"
+        }
+      ],
+      "options": [
+        "1 French funk",
+        "2 Dark electro",
+        "3 Club electro",
+        "4 Airy funk",
+        "5 Brass funk"
+      ]
     }
   ]
 }
