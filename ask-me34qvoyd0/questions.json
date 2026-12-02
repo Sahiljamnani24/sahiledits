@@ -878,6 +878,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qy81u4i",
+      "kind": "ok",
+      "question": "Paras T6 Intentionally: make final with style-I subtitles?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T19:36:53+05:30",
+      "body": "T6 \"Slow living = intentionally\": no B-roll change (one night take, nothing better fits).\nOnly changes: subtitles in style I (the f**k stays starred), no black frames at the end.\nOK to make the final with these subtitles?",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
