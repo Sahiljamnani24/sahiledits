@@ -689,6 +689,19 @@
         "text": "",
         "time": "2026-12-02T11:43:04.859Z"
       }
+    },
+    {
+      "id": "qq7dl1r",
+      "kind": "ok",
+      "question": "Glimpse v10 (from Paras's liked v2): OK with these small fixes?",
+      "context": "Building it now; nothing goes to Paras",
+      "from": "glimpse-v2",
+      "time": "2026-12-02T17:57:16+05:30",
+      "body": "Glimpse v10 = Paras's liked v2 (26 Nov), small fixes only. Same cut, same shots, same music, same voice, same captions, same title, same length (49 s).\n\n1. 0:00 guest on the porch \"again I have to visit this\" - KEPT\n2. 0:04 title over the sunlit garden - KEPT (same words, same gold font: it copies Paras's own October glimpse title)\n3. 0:08 petting the dog - CHANGED: white wall less burnt\n4. 0:10 cat in the sun - CHANGED: less bright (Paras: cat light did not look like sun)\n5. 0:12 yoga on the mat - CHANGED: white T-shirt and floor less burnt\n6. 0:14 meditation on the stump - CHANGED: white shirt less burnt\n7. 0:15 reading on the red sofa - KEPT\n8. 0:18 dog asleep - KEPT\n9. 0:19 curry pan - KEPT\n10. 0:22 cook smiling - CHANGED: bright background less burnt\n11. 0:25 sun through branches - CHANGED: sky less burnt\n12. 0:27 sun on the water - KEPT\n13. 0:29 orange sunset + branch - KEPT\n14. 0:31 calm sea - CHANGED: white sky gets some detail back\n15. 0:33 writing letters - KEPT\n16. 0:34 letter table - KEPT\n17. 0:36 hug - KEPT (you called it good)\n18. 0:40 guest laughing with her letter - KEPT\n19. 0:43 end card over the dusk sea - CHANGED: \"Next circle 4-6 December\" and \"comment SLOW to know more\" removed (date goes old; Paras: don't promote the next circle every time). New line: \"Take a break / before life breaks you.\" Same font, same place.\n\nGrade fix = only the burnt white parts get softer (Paras 28 Nov: \"too bright, blast\"). Dark parts and colours stay as in v2.\nAlready fine in v2, kept: no shaky shot (you OK'd hug + laugh), no black at the end, sound and picture end together, -14 LUFS.\n\nTap OK, or No + the numbers you don't want (I will put those back like v2).\nExample: \"keep the comment SLOW line\" or \"no grade change\".",
+      "options": [
+        "OK",
+        "No (say which)"
+      ]
     }
   ]
 }
