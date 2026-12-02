@@ -746,6 +746,15 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "q9yu8rh",
+      "kind": "text",
+      "question": "--help",
+      "context": "",
+      "from": "",
+      "time": "2026-12-02T18:44:34+05:30",
+      "options": []
     }
   ]
 }
