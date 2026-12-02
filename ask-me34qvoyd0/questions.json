@@ -825,7 +825,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, send it",
+        "text": "",
+        "time": "2026-12-02T14:07:07.190Z"
+      }
     },
     {
       "id": "qs5mdx9",
