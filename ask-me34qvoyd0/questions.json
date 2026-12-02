@@ -759,6 +759,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qmgcb26",
+      "kind": "ok",
+      "question": "Studio Lolita hero v1: OK with this plan? (building it now)",
+      "context": "",
+      "from": "lolita",
+      "time": "2026-12-02T19:23:56+05:30",
+      "body": "Studio Lolita: 16:9 website hero, about 31 s, no text on screen. I am building it now with these defaults.\n\nSHOTS (from her 79 clips + 30 photos)\n1. 0:00 Hands on a camera, close (BTS) 1.7 s\n2. 0:02 Her POV: thumb on the camera dial 1.7 s\n3. 0:03 Restaurant LEON dining room (drums start here) 1.7 s\n4. 0:05 Red cocktail with dried orange 0.9 s\n5. 0:06 Plated food, close 0.9 s\n6. 0:07 Wine poured at a dinner table 1.7 s\n7. 0:09 Whisky glass in a hand, slow motion 0.9 s\n8. 0:10 LEON table setting 0.9 s\n9. 0:10 Phone filming a living room 1.7 s\n10. 0:12 8 showroom photos flipped fast, a camera click on each 1.7 s\n11. 0:14 Big furniture showroom, slow move (4K) 1.7 s\n12. 0:15 Orange sofa and curtains 0.9 s\n13. 0:16 Sun on a parquet floor 0.9 s\n14. 0:17 Clothing store, man walking 1.7 s\n15. 0:19 Fashion model smiling 0.9 s\n16. 0:20 Model in black jacket 0.9 s\n17. 0:21 Event hall from above 1.7 s\n18. 0:22 Crowd through a big doorway 0.9 s\n19. 0:23 Seated dinner in the hall 0.9 s\n20. 0:24 Champagne glass in a hand 0.9 s\n21. 0:25 Guests watching the artist 0.9 s\n22. 0:26 Blue paint cup and brush 0.9 s\n23. 0:27 Blue paint stroke on a white wall 0.9 s\n24. 0:27 Artist painting the blue wall 1.7 s\n25. 0:29 Her logo on her own blue, last 1.7 s (the blue paint leads into the blue)\n\nSOUND\nSoft warm groove, no vocals: \"Thinking About You\" (Mixkit, free licence, OK for client work). Gemini picked it from 28; it fits her examples. On top: camera clicks (photo flip, opening, logo), soft whooshes on 2-3 cuts, pour / glass clinks on the drink shots. All quiet, not flashy. -14 LUFS.\n\nYOUR CALL (OK = all defaults)\n- Music + sound fx (default) or only sound fx?\n- Logo at the end (default: yes, small, 1.7 s)?\n- 1080p mp4 (default). 4K is not worth it: most of her clips are phone-size.\nNot sent to Lola. You see v1 first (due Fri 4 Dec).",
+      "options": [
+        "OK, all defaults",
+        "Change (write note)"
+      ]
     }
   ]
 }
