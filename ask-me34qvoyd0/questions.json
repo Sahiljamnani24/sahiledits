@@ -418,7 +418,12 @@
       "options": [
         "Yes",
         "v6"
-      ]
+      ],
+      "answered": {
+        "answer": "other",
+        "text": "This is already completed",
+        "time": "2026-12-02T05:22:27.723Z"
+      }
     },
     {
       "id": "q24prr6",
