@@ -852,6 +852,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qjxtd35",
+      "kind": "ok",
+      "question": "Paras F1 Feel It: OK with Paras on camera + 3 new B-roll?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T19:36:43+05:30",
+      "body": "F1 \"Feel It\": new B-roll check. Before, the whole reel was B-roll over his voice (mostly the man at the sea).\nNow Paras talks on camera for most of it (his face, tightened so his knee does not fill the bottom), with 3 B-roll moments.\n\nCHANGED\n1, 3, 4, 6, 7, 9. Paras talking (sea, branches, steps, trees -> his face).\n2. (0:05) \"true happiness of this life\": a woman walking -> friends laughing in the evening grass.\n5. (0:18) \"feel kar paana\": garden steps -> sunlit flower buds, soft and close.\n10. (0:38, end) \"stone bana raha hoon\": sunset branches -> rocks by the sea (made a bit darker, the sky was burning white).\n\nKEPT\n8. (0:29) Paras talking, as before (now framed like the other face shots).\n\nWatch the changed spots: https://drive.google.com/open?id=13kJuCMbrapJo01xLr0uARUlSbORiTohP\n\nAfter your OK: subtitles in style I.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
