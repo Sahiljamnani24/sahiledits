@@ -800,6 +800,19 @@
         "text": "Don't send price and price is to low anyway this is not price i want to charge, write something different",
         "time": "2026-12-02T13:56:57.836Z"
       }
+    },
+    {
+      "id": "qbj6lwf",
+      "kind": "ok",
+      "question": "#5 Studio Lolita | Freelance Digital Marketing (@studiololita.be) wrote on Instagram: \"this is what i got: examples (4 IG posts), no text on screen, sound fx, not too flashy, all content: we.tl link. what are your prices for editing like after the first free trial?\". Send this reply from SJ?",
+      "context": "",
+      "from": "ig-replies",
+      "time": "2026-12-02T19:34:21+05:30",
+      "body": "Got the files, I'm on it. For pricing, it usually depends on monthly volume and scope, so let's see how you like the first edit and we can work out a fair rate.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
