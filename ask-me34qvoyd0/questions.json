@@ -839,6 +839,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qj0d9pg",
+      "kind": "ok",
+      "question": "Paras T4 Find your people: OK with these 7 changes?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T19:36:39+05:30",
+      "body": "T4 \"Find your people\": new B-roll check. 7 shots changed.\n\nCHANGED\n2 + 3. (0:12-0:17) the apples line: dog walk + man at the sea -> back to Paras talking (his best line, his face carries it).\n4. (0:17) \"it's a journey\": sunset sea -> a guest at the gate, walking up a leafy hill path.\n7. (0:37) \"five, ten friends\": dinner prep -> friends around the dinner table at night.\n8. (0:40) \"the gathering grows\": lunch table -> a bigger group together on the hill.\n9. (0:42) \"purpose\": the cook -> back to Paras.\n11. (0:50, end) \"it will be magic\": sunset branches -> friends laughing in the grass with drinks.\n\nKEPT\n1, 5, 6, 10. Paras talking and the hook.\n\nWatch the 7 changed spots: https://drive.google.com/open?id=1gFsrNDdQ3uvH18Yz6yQZMGZRPMB9v561\n\nAfter your OK: subtitles in style I.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
