@@ -719,7 +719,12 @@
         "60 s: drop 3 parts",
         "78 s: drop 2 parts",
         "Keep full 107 s"
-      ]
+      ],
+      "answered": {
+        "answer": "78 s: drop 2 parts",
+        "text": "",
+        "time": "2026-12-02T14:08:18.092Z"
+      }
     },
     {
       "id": "qslrqv7",
