@@ -936,6 +936,36 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "q0aoaau",
+      "kind": "pick",
+      "question": "Apricity (Paras: start + end felt abrupt). Which start + end?",
+      "context": "Each clip = new first 7 s, a black gap, new last 10 s. Middle = your v9 cut, untouched. Same night footage only (she writes the poem, DJI0246). Mixing is fine: write e.g. 'start B, end A' in the box.",
+      "from": "apricity-ends",
+      "time": "2026-12-02T22:07:55+05:30",
+      "items": [
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=1oK7KLTjRFfsAAOxg7VtGpusEUxwn40gH",
+          "label": "A: writing shot 1.5 s + long sunset fade"
+        },
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=1AntjeyCtZibxHGZq5Vc2eaKSM5hEQro2",
+          "label": "B: her voice over writing shot + stay on her laugh"
+        },
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=1U_dK9yzn5c_3Oz3BmP0NwgxTP2cwawCN",
+          "label": "C: soft fade-in + closing apricity line"
+        }
+      ],
+      "options": [
+        "A: writing shot 1.5 s + long sunset fade",
+        "B: her voice over writing shot + stay on her laugh",
+        "C: soft fade-in + closing apricity line"
+      ]
     }
   ]
 }
