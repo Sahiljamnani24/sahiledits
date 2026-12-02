@@ -1023,6 +1023,36 @@
         "4 Airy funk",
         "5 Brass funk"
       ]
+    },
+    {
+      "id": "q7jp8jq",
+      "kind": "pick",
+      "question": "Apricity start (still bad): what was wrong = no music for 4.5 s + dark soft first shot + jolting cut. Which start? (first 15 s each)",
+      "context": "",
+      "from": "apricity-ends",
+      "time": "2026-12-02T23:02:47+05:30",
+      "items": [
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=1WODzJnQnuoBfiymcvDydTv7Sd7rJTMJH",
+          "label": "P: new shot only"
+        },
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=13NavI2YyrhqUkNfCAH4oJ5hd-Y1QM02y",
+          "label": "Q: new shot + music from start"
+        },
+        {
+          "type": "link",
+          "url": "https://drive.google.com/open?id=1TlJSF23JoczRniTLdwzX8CoEZA2dGheL",
+          "label": "R: old shot + music from start"
+        }
+      ],
+      "options": [
+        "P: new shot only",
+        "Q: new shot + music from start",
+        "R: old shot + music from start"
+      ]
     }
   ]
 }
