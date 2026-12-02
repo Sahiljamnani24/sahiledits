@@ -746,6 +746,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qjssp2a",
+      "kind": "ok",
+      "question": "Paras L1 Letters: OK with this new end shot?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-02T18:45:08+05:30",
+      "body": "L1 \"Letters\" reel: new B-roll check. Only 1 shot changed. The rest is your cut.\n\nCHANGED\n10. End line (30.1 s): daytime dog walk -> birds flying under the evening moon. Why: the reel is about the last night; a daytime shot after the night scene broke the mood.\n\nKEPT\n1-9. Paras talking, guests writing (the 2 drone shots you picked), Paras writing, \"please be emotional\", the hug, the laugh.\nNote: the \"pink flowers\" writing shot (3) is also in Glimpse v9.\n\nWatch the changed spot (6 s): https://drive.google.com/open?id=1wvkJOdbZaqEankf0h4BP2DDlK3YbHIKF\n\nAfter your OK: subtitles in style I, the title \"The last night / letters for each other\" in the Glimpse serif look, end card \"Slow Live with Paras\". Nothing goes to Paras before you see it.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
