@@ -1071,6 +1071,19 @@
         "text": "",
         "time": "2026-12-03T03:01:37.179Z"
       }
+    },
+    {
+      "id": "qfuhve1",
+      "kind": "ok",
+      "question": "#9 Katie | Marketing, Branding & Websites (@digitally.enhanced.marketing) wrote on Instagram: \"Hi Sahil, sure, I'd love to see some reels and understand your packages.\". Send this reply from SJ? (this one needs your call)",
+      "context": "",
+      "from": "ig-replies",
+      "time": "2026-12-03T08:41:55+05:30",
+      "body": "Great! How many reels a month are you thinking? I'll send a couple of my reels and a package that fits.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
