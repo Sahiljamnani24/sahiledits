@@ -1136,7 +1136,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, send it",
+        "text": "",
+        "time": "2026-12-03T06:40:09.261Z"
+      }
     }
   ]
 }
