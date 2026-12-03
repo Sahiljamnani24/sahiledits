@@ -1071,6 +1071,19 @@
         "text": "",
         "time": "2026-12-03T03:01:37.179Z"
       }
+    },
+    {
+      "id": "q7dxp66",
+      "kind": "choice",
+      "question": "Paras reels: 'add 1-2 more stocks' was for which reel?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-03T10:41:48+05:30",
+      "options": [
+        "Not only for broken people (T2)",
+        "What Slow Live really is (T1)",
+        "Both"
+      ]
     }
   ]
 }
