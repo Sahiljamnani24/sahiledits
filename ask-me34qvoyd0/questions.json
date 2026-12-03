@@ -1108,7 +1108,12 @@
       "options": [
         "Delete it, end on Paras",
         "Replace it with a better stock"
-      ]
+      ],
+      "answered": {
+        "answer": "Replace it with a better stock",
+        "text": "",
+        "time": "2026-12-03T05:27:39.697Z"
+      }
     }
   ]
 }
