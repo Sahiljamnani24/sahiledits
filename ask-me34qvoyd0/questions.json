@@ -1124,6 +1124,15 @@
         "text": "",
         "time": "2026-12-03T05:27:39.697Z"
       }
+    },
+    {
+      "id": "q32iwqq",
+      "kind": "text",
+      "question": "--help",
+      "context": "",
+      "from": "",
+      "time": "2026-12-03T11:32:17+05:30",
+      "options": []
     }
   ]
 }
