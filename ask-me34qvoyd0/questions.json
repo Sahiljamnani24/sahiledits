@@ -1065,7 +1065,12 @@
       "options": [
         "Yes, send",
         "No, skip today"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, send",
+        "text": "",
+        "time": "2026-12-03T03:01:37.179Z"
+      }
     }
   ]
 }
