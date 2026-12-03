@@ -1053,6 +1053,19 @@
         "Q: new shot + music from start",
         "R: old shot + music from start"
       ]
+    },
+    {
+      "id": "qpsr6eu",
+      "kind": "ok",
+      "question": "Send these 15 DMs from SJ tonight?",
+      "context": "Yesterday: 11 sent, 0 skipped. White-label free-edit DM to small agencies (25 Nov).",
+      "from": "dm-daily",
+      "time": "2026-12-03T08:01:56+05:30",
+      "body": "15 new people for today. Same message to everyone:\n\n\"Can I edit one client reel for you free, under your name? If you don't like it, I'll pay you for your time.\"\n\n1. @shropshirecreativeagency | UK | 1.5K followers | about 1 reels a week, last post 4 days ago | video production and digital design agency\n2. @com.ma.studio | Australia | 1.3K followers | about 2 reels a week, last post 5 days ago | strategic video production and marketing\n3. @eighty_days | UK | 1.4K followers | about 1 reels a week, last post yesterday | hotel and travel marketing agency\n4. @readysetsoldmedia | Canada | 1.6K followers | about 1 reels a week, last post 3 days ago | real estate videography and social reels\n5. @socialaesthetics.agency | UK | 2K followers | about 1 reels a week, last post yesterday | luxury social media management and content\n6. @podshoponline | UK | 2.1K followers | about 1 reels a week, last post yesterday | podcast recording studio and clip production\n7. @photos4re | Canada | 896 followers | about 1 reels a week, last post 5 days ago | real estate video and media production\n8. @miavo_studios | Australia | 7.7K followers | about 1 reels a week, last post 3 days ago | video production and social media marketing\n9. @mudstudios | EU | 4K followers | about 1 reels a week, last post yesterday | creative production house and studio\n10. @apexmediauk | UK | 1.1K followers | about 1 reels a week, last post yesterday | video content production agency\n11. @talkthetaste | UAE | 7.7K followers | about 1 reels a week, last post 6 days ago | hospitality marketing and visual production\n12. @anthropologymarketing | Australia | 1.1K followers | about 1 reels a week, last post 6 days ago | social media and branding agency\n13. @steermedia | UAE | 590 followers | about 1 reels a week, last post 5 days ago | video production and creative digital agency\n14. @thecontentsuiteofficial | UK | 163 followers | about 1 reels a week, last post yesterday | hospitality social media and content creation\n15. @seensocially | UK | 3.6K followers | about 1 reels a week, last post 12 days ago | social media and monthly content creation\n\nSent from SJ tonight, 19:00 to 23:30, 3 to 5 minutes apart.\nNo need to tap: if you don't answer, they go out by themselves. Tap \"No, skip today\" to stop them, or type a note to hold them.\nStops by itself if Instagram shows any warning.",
+      "options": [
+        "Yes, send",
+        "No, skip today"
+      ]
     }
   ]
 }
