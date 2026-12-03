@@ -1084,6 +1084,19 @@
         "What Slow Live really is (T1)",
         "Both"
       ]
+    },
+    {
+      "id": "q9cguzo",
+      "kind": "choice",
+      "question": "Paras 'Intentionally' reel (T6): what do you want?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-03T10:41:53+05:30",
+      "options": [
+        "Start where he says it and they laugh, no stocks at all",
+        "Only change the first stock, no other stocks",
+        "Change first stock + add a few around 'kya baat kar rahe ho yaar'"
+      ]
     }
   ]
 }
