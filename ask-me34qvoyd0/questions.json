@@ -1097,6 +1097,18 @@
         "Only change the first stock, no other stocks",
         "Change first stock + add a few around 'kya baat kar rahe ho yaar'"
       ]
+    },
+    {
+      "id": "qar72in",
+      "kind": "choice",
+      "question": "Paras 'Feel It' reel (F1): the last stock (rocks at 0:41)?",
+      "context": "",
+      "from": "paras-reels",
+      "time": "2026-12-03T10:41:58+05:30",
+      "options": [
+        "Delete it, end on Paras",
+        "Replace it with a better stock"
+      ]
     }
   ]
 }
