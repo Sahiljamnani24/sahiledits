@@ -1071,6 +1071,19 @@
         "text": "",
         "time": "2026-12-03T03:01:37.179Z"
       }
+    },
+    {
+      "id": "qc329pu",
+      "kind": "ok",
+      "question": "#10 Katie | Marketing, Branding & Websites (@digitally.enhanced.marketing) wrote on Instagram: \"Hi Sahil, sure, I'd love to see some reels and understand your packages.\". Send this reply from SJ? (this one needs your call)",
+      "context": "",
+      "from": "ig-replies",
+      "time": "2026-12-03T08:47:39+05:30",
+      "body": "Great! Let me show you on your own content. I'm re-editing your $17,670 reel and will send it tomorrow with one more sample. Roughly how many reels a month do you need, for you and your clients? Then I'll send a package that fits.",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
