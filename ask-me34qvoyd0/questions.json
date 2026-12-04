@@ -1135,7 +1135,12 @@
       "options": [
         "Start again tomorrow (10 DMs)",
         "Keep it stopped"
-      ]
+      ],
+      "answered": {
+        "answer": "Keep it stopped",
+        "text": "",
+        "time": "2026-12-04T03:43:09.452Z"
+      }
     }
   ]
 }
