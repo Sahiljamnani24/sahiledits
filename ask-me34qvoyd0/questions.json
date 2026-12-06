@@ -1222,7 +1222,12 @@
         "Yes, show both",
         "Family yes, no kid",
         "No family, no kid"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, show both",
+        "text": "",
+        "time": "2026-12-06T16:59:53.030Z"
+      }
     }
   ]
 }
