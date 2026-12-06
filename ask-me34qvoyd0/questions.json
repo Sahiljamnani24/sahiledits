@@ -1180,6 +1180,18 @@
         "B. Acoustic guitar + birds",
         "C. Soft piano"
       ]
+    },
+    {
+      "id": "qjh5vaz",
+      "kind": "choice",
+      "question": "Only 4 Slowcations (5.0-8.0) have footage on Paras's Drive. 1.0-4.0 (and 9.0?) have none. What do I do?",
+      "context": "Plan says 8 aftermovies",
+      "from": "Slowcation aftermovies",
+      "time": "2026-12-06T14:32:30+05:30",
+      "options": [
+        "I'll ask Paras for the old footage",
+        "Make only 4 films"
+      ]
     }
   ]
 }
