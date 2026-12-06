@@ -1179,7 +1179,12 @@
         "A. Warm indie-soul groove",
         "B. Acoustic guitar + birds",
         "C. Soft piano"
-      ]
+      ],
+      "answered": {
+        "answer": "other",
+        "text": "Do similar to previous video",
+        "time": "2026-12-06T09:18:00.805Z"
+      }
     },
     {
       "id": "qjh5vaz",
