@@ -1210,6 +1210,19 @@
         "B",
         "C"
       ]
+    },
+    {
+      "id": "qmzcsrx",
+      "kind": "choice",
+      "question": "Paras Hyderabad vlog: OK to show the family flat + the kid (Dholpur / camera me) publicly?",
+      "context": "",
+      "from": "paras-hyd-vlog",
+      "time": "2026-12-06T22:27:53+05:30",
+      "options": [
+        "Yes, show both",
+        "Family yes, no kid",
+        "No family, no kid"
+      ]
     }
   ]
 }
