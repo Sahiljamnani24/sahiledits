@@ -1196,7 +1196,12 @@
       "options": [
         "I'll ask Paras for the old footage",
         "Make only 4 films"
-      ]
+      ],
+      "answered": {
+        "answer": "I'll ask Paras for the old footage",
+        "text": "",
+        "time": "2026-12-06T17:00:32.304Z"
+      }
     },
     {
       "id": "qxt19hs",
