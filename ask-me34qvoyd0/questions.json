@@ -1154,6 +1154,19 @@
         "OK, go",
         "Change it"
       ]
+    },
+    {
+      "id": "q2e4c5l",
+      "kind": "choice",
+      "question": "Aftermovie format? (8.0 was filmed vertical)",
+      "context": "",
+      "from": "Slowcation aftermovies",
+      "time": "2026-12-06T14:32:23+05:30",
+      "options": [
+        "9:16, about 80 s (IG + Shorts)",
+        "16:9 YouTube, 2-3 min",
+        "Both"
+      ]
     }
   ]
 }
