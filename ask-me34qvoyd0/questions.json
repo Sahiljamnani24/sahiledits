@@ -1167,6 +1167,19 @@
         "16:9 YouTube, 2-3 min",
         "Both"
       ]
+    },
+    {
+      "id": "q30uujm",
+      "kind": "choice",
+      "question": "Music feel for aftermovie 1? (then I bring 3 real tracks)",
+      "context": "",
+      "from": "Slowcation aftermovies",
+      "time": "2026-12-06T14:32:27+05:30",
+      "options": [
+        "A. Warm indie-soul groove",
+        "B. Acoustic guitar + birds",
+        "C. Soft piano"
+      ]
     }
   ]
 }
