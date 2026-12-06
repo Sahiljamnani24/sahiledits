@@ -1197,6 +1197,19 @@
         "I'll ask Paras for the old footage",
         "Make only 4 films"
       ]
+    },
+    {
+      "id": "qxt19hs",
+      "kind": "choice",
+      "question": "Paras Hyderabad vlog: which angle? A = slow guy in the AI room (home vs conference, 75-90 s, 16:9). B = 48 hours diary. C = 30-40 s stage-only reel (expiry-date line).",
+      "context": "",
+      "from": "paras-hyd-vlog",
+      "time": "2026-12-06T22:27:49+05:30",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
     }
   ]
 }
