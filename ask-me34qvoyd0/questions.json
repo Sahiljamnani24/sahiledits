@@ -1320,7 +1320,12 @@
       "context": "",
       "from": "auntie-pdf",
       "time": "2026-12-08T00:12:36+05:30",
-      "options": []
+      "options": [],
+      "answered": {
+        "answer": "text",
+        "text": "Not mention price",
+        "time": "2026-12-07T18:48:39.953Z"
+      }
     },
     {
       "id": "qr84xsh",
