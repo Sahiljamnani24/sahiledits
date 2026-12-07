@@ -1297,6 +1297,18 @@
         "No, only videos already sent to Paras",
         "Yes, add them too (no link yet)"
       ]
+    },
+    {
+      "id": "q9ez5gd",
+      "kind": "choice",
+      "question": "Which text do you send to the Paras team group for the old Slowcation footage? (you send it, I won't)",
+      "context": "Short one, or the longer one that also asks about 9.0. Tap Other to change words.",
+      "from": "Slowcation aftermovies",
+      "time": "2026-12-07T21:27:04+05:30",
+      "options": [
+        "guys slowcation 1, 2, 3, 4 ki videos kisi ke pass hai kya? drive pe sirf 5 se 8 ka hai. phone wala bhi chalega, yaha daal do pls\nhttps://drive.google.com/drive/folders/1fryoLl4DroOlGwjRtCrUqF3GyAhnEZ90",
+        "paras bhai ek baar aur puch rha hu, aftermovies ke liye slowcation 1.0, 2.0 goa, 3.0 aur 4.0 manali ka footage chahiye. drive pe sirf 5.0 se 8.0 ka hai\njiske pass bhi ho camera ya phone, raw clips testimonials sab chalega\nyaha \"Slowcation 2.0\" jaisa folder bana ke daal do\nhttps://drive.google.com/drive/folders/1fryoLl4DroOlGwjRtCrUqF3GyAhnEZ90\naur 9.0 manali hua tha kya? hua tha to uska bhi bej dena"
+      ]
     }
   ]
 }
