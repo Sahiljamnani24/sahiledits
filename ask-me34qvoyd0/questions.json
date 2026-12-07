@@ -1285,6 +1285,18 @@
         "New sheet, only for Sneha (your status sheet stays private)",
         "New tab in your Paras status sheet"
       ]
+    },
+    {
+      "id": "q6zv5v6",
+      "kind": "choice",
+      "question": "Put videos Paras has NOT seen yet in Sneha's sheet? (3 Airbnb guest reels v2, Hyderabad vlog v1)",
+      "context": "",
+      "from": "Sneha video sheet",
+      "time": "2026-12-07T21:24:37+05:30",
+      "options": [
+        "No, only videos already sent to Paras",
+        "Yes, add them too (no link yet)"
+      ]
     }
   ]
 }
