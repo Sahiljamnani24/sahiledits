@@ -1312,6 +1312,15 @@
         "text": "",
         "time": "2026-12-07T16:06:53.434Z"
       }
+    },
+    {
+      "id": "q1zlmee",
+      "kind": "text",
+      "question": "Auntie house PDF: which WhatsApp/phone number goes on it, and the rates? (per night + per week, or write 'no price, ask on WhatsApp')",
+      "context": "",
+      "from": "auntie-pdf",
+      "time": "2026-12-08T00:12:36+05:30",
+      "options": []
     }
   ]
 }
