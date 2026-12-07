@@ -1333,7 +1333,12 @@
         "The Hidden House, Anjuna",
         "Casa Sombra (Konkani-Portuguese feel: house in the shade)",
         "Under the Trees, Anjuna"
-      ]
+      ],
+      "answered": {
+        "answer": "The Hidden House, Anjuna",
+        "text": "",
+        "time": "2026-12-07T18:48:12.667Z"
+      }
     }
   ]
 }
