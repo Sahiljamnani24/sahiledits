@@ -1260,6 +1260,19 @@
       "from": "arossim-reel",
       "time": "2026-12-07T13:03:52+05:30",
       "options": []
+    },
+    {
+      "id": "qy9dsqt",
+      "kind": "ok",
+      "question": "New DM style: which ones feel right?",
+      "context": "5 old vs new DMs",
+      "from": "DM writing fix",
+      "time": "2026-12-07T21:00:22+05:30",
+      "body": "Old DMs = praise + \"I'm Sahil\" + same last line. Looks like AI.\nNew = their first name + one short question. Which feel right?\n\n1) Nina (podcast studio)\nOLD: Those podcast clips coming out of your studio look great, I edit short form and I'll edit one reel for you free. If you don't like it, I'll pay you for your time.\nNEW: Hi Nina, can I edit one of your podcast clips for free? if you don't like it I'll pay you for your time\n\n2) Filip (agency in Galway)\nOLD: Really like the social and ad creative you're running out of Galway, I'm a video editor and I'll edit one client reel for you free. If you don't like it, I'll pay you for your time.\nNEW: Hey Filip, who edits the reels for your Galway clients? I'd like to do one for free, and if it's not good I'll pay you for your time\n\n3) Ricardo (agency in Calgary)\nOLD: Been checking out the social content you make in Calgary, I'm Sahil and I'll edit one client reel for you free. If you don't like it, I'll pay you for your time.\nNEW: can I edit your next client reel for free? if you don't like it I'll pay you for your time\n\n4) Paul (podcast studio)\nOLD: Clean highlight clips from your video podcasts lately, I'm a video editor and I'll edit one reel for you free. If you don't like it, I'll pay you for your time.\nNEW: Hi Paul, if you ever have too many highlight clips to cut, send me one. I'll edit it free so you can see if I'm any good\n\n5) A REPLY (Lola asked \"what is your pricing like for video editing\")\nOLD: Thanks Lola, so happy you like it! Reels are $45 each, or $320 a month for 8. Bigger edits like this hero video are $150. Reels come back within 3 days, with 2 rounds of changes.\nNEW: $40 a reel, or $320 a month if you need 8. something longer like the hero video is $150\n\nTap \"All good\" if all 5 are right. Or tap Other and write the numbers you like, e.g. \"1 2 5\".",
+      "options": [
+        "All good",
+        "None, too AI"
+      ]
     }
   ]
 }
