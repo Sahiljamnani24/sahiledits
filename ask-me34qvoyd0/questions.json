@@ -1251,6 +1251,15 @@
         "New song: show me 3 to pick",
         "Keep Electric Feel, mix it better"
       ]
+    },
+    {
+      "id": "q1uw2bu",
+      "kind": "text",
+      "question": "Arossim reel: you said 'P8, change'. What did you mean? (B8 = the bathroom shot at 0:22)",
+      "context": "",
+      "from": "arossim-reel",
+      "time": "2026-12-07T13:03:52+05:30",
+      "options": []
     }
   ]
 }
