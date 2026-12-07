@@ -1321,6 +1321,19 @@
       "from": "auntie-pdf",
       "time": "2026-12-08T00:12:36+05:30",
       "options": []
+    },
+    {
+      "id": "qr84xsh",
+      "kind": "choice",
+      "question": "Auntie house PDF: name for the house?",
+      "context": "",
+      "from": "auntie-pdf",
+      "time": "2026-12-08T00:12:40+05:30",
+      "options": [
+        "The Hidden House, Anjuna",
+        "Casa Sombra (Konkani-Portuguese feel: house in the shade)",
+        "Under the Trees, Anjuna"
+      ]
     }
   ]
 }
