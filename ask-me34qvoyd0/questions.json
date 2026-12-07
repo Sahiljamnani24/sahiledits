@@ -1273,6 +1273,18 @@
         "All good",
         "None, too AI"
       ]
+    },
+    {
+      "id": "qw54ki3",
+      "kind": "choice",
+      "question": "Sneha's video sheet: where should I make it?",
+      "context": "Same layout as her ASR sheet: #, Program, Video, Type, Posted, Drive link, Remark",
+      "from": "Sneha video sheet",
+      "time": "2026-12-07T21:24:33+05:30",
+      "options": [
+        "New sheet, only for Sneha (your status sheet stays private)",
+        "New tab in your Paras status sheet"
+      ]
     }
   ]
 }
