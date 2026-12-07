@@ -1309,6 +1309,19 @@
         "guys slowcation 1, 2, 3, 4 ki videos kisi ke pass hai kya? drive pe sirf 5 se 8 ka hai. phone wala bhi chalega, yaha daal do pls\nhttps://drive.google.com/drive/folders/1fryoLl4DroOlGwjRtCrUqF3GyAhnEZ90",
         "paras bhai ek baar aur puch rha hu, aftermovies ke liye slowcation 1.0, 2.0 goa, 3.0 aur 4.0 manali ka footage chahiye. drive pe sirf 5.0 se 8.0 ka hai\njiske pass bhi ho camera ya phone, raw clips testimonials sab chalega\nyaha \"Slowcation 2.0\" jaisa folder bana ke daal do\nhttps://drive.google.com/drive/folders/1fryoLl4DroOlGwjRtCrUqF3GyAhnEZ90\naur 9.0 manali hua tha kya? hua tha to uska bhi bej dena"
       ]
+    },
+    {
+      "id": "q7wwnbk",
+      "kind": "choice",
+      "question": "Auntie house photos: by 'OneDrive' do you mean the One Touch hard drive? It is not plugged in now. I am copying to Expansion HDD + your Google Drive anyway.",
+      "context": "",
+      "from": "auntie-photos",
+      "time": "2026-12-07T21:28:21+05:30",
+      "options": [
+        "One Touch: I will plug it in",
+        "Expansion + Google Drive is enough",
+        "Microsoft OneDrive"
+      ]
     }
   ]
 }
