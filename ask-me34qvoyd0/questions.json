@@ -1309,7 +1309,12 @@
         "One Touch: I will plug it in",
         "Expansion + Google Drive is enough",
         "Microsoft OneDrive"
-      ]
+      ],
+      "answered": {
+        "answer": "Expansion + Google Drive is enough",
+        "text": "",
+        "time": "2026-12-07T16:06:53.434Z"
+      }
     }
   ]
 }
