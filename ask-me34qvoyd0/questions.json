@@ -1362,6 +1362,19 @@
         "text": "",
         "time": "2026-12-08T06:03:02.569Z"
       }
+    },
+    {
+      "id": "qvr633a",
+      "kind": "choice",
+      "question": "Rapid fire, 0:53: what sound should I remove?",
+      "context": "Your note said 'remove the sound of the at 53' - one word was missing.",
+      "from": "TPB rapid fire",
+      "time": "2026-12-08T12:44:21+05:30",
+      "options": [
+        "The bell ring (0:52-0:53)",
+        "The click/noise just before Sherin says 'So who looks after it'",
+        "Both"
+      ]
     }
   ]
 }
