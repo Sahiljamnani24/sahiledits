@@ -1344,6 +1344,19 @@
         "text": "",
         "time": "2026-12-07T18:48:12.667Z"
       }
+    },
+    {
+      "id": "qphjewa",
+      "kind": "choice",
+      "question": "Rapid fire script is in Google Chat. You're at the Mac in office hours. Can I open Chat (Profile 5) in a Chrome window for ~1 min to copy it?",
+      "context": "Footage found: One Touch/2 skits + 1 rapid fire/PK/C2796 (PK + Sherin, bell). I'm cutting from the transcript meanwhile.",
+      "from": "TPB rapid fire",
+      "time": "2026-12-08T11:27:20+05:30",
+      "options": [
+        "Yes, open it now",
+        "Wait till I'm away",
+        "I'll paste it in the Message box"
+      ]
     }
   ]
 }
