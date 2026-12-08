@@ -1375,6 +1375,46 @@
         "The click/noise just before Sherin says 'So who looks after it'",
         "Both"
       ]
+    },
+    {
+      "id": "qv4nx82",
+      "kind": "pick",
+      "question": "Rapid fire Goa vs Coorg: which song? (first 22 s with each)",
+      "context": "Goodie Bag = bad. Other: type a song (Dracula / Feel Good Inc need a download; Expansion HDD with the old copies is not plugged in) or 'no music'",
+      "from": "TPB rapid fire",
+      "time": "2026-12-08T13:01:30+05:30",
+      "items": [
+        {
+          "type": "video",
+          "url": "m/qv4nx82/1.mp4",
+          "poster": "m/qv4nx82/1.jpg",
+          "label": "Back On 74"
+        },
+        {
+          "type": "video",
+          "url": "m/qv4nx82/2.mp4",
+          "poster": "m/qv4nx82/2.jpg",
+          "label": "Island In The Sun"
+        },
+        {
+          "type": "video",
+          "url": "m/qv4nx82/3.mp4",
+          "poster": "m/qv4nx82/3.jpg",
+          "label": "Lovely Day"
+        },
+        {
+          "type": "video",
+          "url": "m/qv4nx82/4.mp4",
+          "poster": "m/qv4nx82/4.jpg",
+          "label": "Heat Waves"
+        }
+      ],
+      "options": [
+        "Back On 74",
+        "Island In The Sun",
+        "Lovely Day",
+        "Heat Waves"
+      ]
     }
   ]
 }
