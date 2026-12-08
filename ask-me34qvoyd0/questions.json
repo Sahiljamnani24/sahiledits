@@ -1387,7 +1387,12 @@
         "Cut my 3",
         "Only the toilet line",
         "Cut nothing"
-      ]
+      ],
+      "answered": {
+        "answer": "Cut nothing",
+        "text": "",
+        "time": "2026-12-08T14:50:09.931Z"
+      }
     },
     {
       "id": "qbkdlu5",
