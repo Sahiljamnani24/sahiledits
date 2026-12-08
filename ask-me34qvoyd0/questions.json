@@ -1423,7 +1423,12 @@
       "options": [
         "No, team reviews as they are",
         "Yes, match Pavan"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, match Pavan",
+        "text": "",
+        "time": "2026-12-08T14:49:08.240Z"
+      }
     },
     {
       "id": "q3z60s4",
