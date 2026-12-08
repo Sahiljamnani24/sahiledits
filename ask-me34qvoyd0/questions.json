@@ -1509,6 +1509,36 @@
         "text": "",
         "time": "2026-12-08T14:48:20.176Z"
       }
+    },
+    {
+      "id": "qeqxhxw",
+      "kind": "pick",
+      "question": "Sam YouTube thumbnail: which one?",
+      "context": "Your note: the text needs something on the page. Same words, 3 ways.",
+      "from": "thumbnails",
+      "time": "2026-12-08T20:57:19+05:30",
+      "items": [
+        {
+          "type": "image",
+          "url": "m/qeqxhxw/1.jpg",
+          "label": "Green label"
+        },
+        {
+          "type": "image",
+          "url": "m/qeqxhxw/2.jpg",
+          "label": "Cream label"
+        },
+        {
+          "type": "image",
+          "url": "m/qeqxhxw/3.jpg",
+          "label": "Yellow word"
+        }
+      ],
+      "options": [
+        "Green label",
+        "Cream label",
+        "Yellow word"
+      ]
     }
   ]
 }
