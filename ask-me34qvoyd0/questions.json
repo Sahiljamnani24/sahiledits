@@ -1356,7 +1356,12 @@
         "Yes, open it now",
         "Wait till I'm away",
         "I'll paste it in the Message box"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, open it now",
+        "text": "",
+        "time": "2026-12-08T06:03:02.569Z"
+      }
     }
   ]
 }
