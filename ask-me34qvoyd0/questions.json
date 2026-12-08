@@ -1375,6 +1375,19 @@
         "The click/noise just before Sherin says 'So who looks after it'",
         "Both"
       ]
+    },
+    {
+      "id": "qwj7zur",
+      "kind": "choice",
+      "question": "Roshni podcast: which risky lines do I cut?",
+      "context": "I read all 57 min. Mostly safe. My 3 cuts, each 1-6 sec (times = the full episode on Drive): 1) 24:31 Paras says many guests had 'motion' (toilet) often. 2) 46:10 Paras: 'a lot of dead people in society, no emotions left' (harsh; also in clip Q1). 3) 47:23 Paras: 'kyunki sabhi harami log hain' (swear; also in clip C6). I KEEP: 'no CEO says be humble' (Q3), 'not ready to treat deep traumas' (C4, good safety line), 'cheap dopamine breaks' (C3), Roshni's anxiety/sleep story (her story, happy end), guests' first names. Tap Other to add more.",
+      "from": "roshni-podcast",
+      "time": "2026-12-08T19:49:37+05:30",
+      "options": [
+        "Cut my 3",
+        "Only the toilet line",
+        "Cut nothing"
+      ]
     }
   ]
 }
