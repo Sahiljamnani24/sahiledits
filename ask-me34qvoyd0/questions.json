@@ -1412,6 +1412,18 @@
         "No, post the wide one",
         "Yes, make 9:16"
       ]
+    },
+    {
+      "id": "qtf6wn5",
+      "kind": "choice",
+      "question": "Roshni 11 clips: add soft music + small zoom-ins like the Pavan reels (3 Dec)?",
+      "context": "Roshni clips now: clean voice, captions, reaction cuts, end card. No music under the talk, no zoom-ins.",
+      "from": "roshni-podcast",
+      "time": "2026-12-08T19:49:51+05:30",
+      "options": [
+        "No, team reviews as they are",
+        "Yes, match Pavan"
+      ]
     }
   ]
 }
