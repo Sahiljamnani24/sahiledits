@@ -1388,6 +1388,18 @@
         "Only the toilet line",
         "Cut nothing"
       ]
+    },
+    {
+      "id": "qbkdlu5",
+      "kind": "choice",
+      "question": "Roshni trailer: keep 'LET'S TALK LIFE' text on top?",
+      "context": "Paras asked for it on 29 Oct. On 3 Dec he did not like that text on the Pavan reels. Removing = the v7 file, no work.",
+      "from": "roshni-podcast",
+      "time": "2026-12-08T19:49:42+05:30",
+      "options": [
+        "Keep it (v9, you OK'd it)",
+        "Remove it"
+      ]
     }
   ]
 }
