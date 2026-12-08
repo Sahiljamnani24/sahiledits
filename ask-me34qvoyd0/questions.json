@@ -1424,6 +1424,19 @@
         "No, team reviews as they are",
         "Yes, match Pavan"
       ]
+    },
+    {
+      "id": "q3z60s4",
+      "kind": "choice",
+      "question": "Paras 'missing testimonials' reel: whose testimonials?",
+      "context": "You said 'missing individual testimonial'. Guftugu band already has a reel. I'm starting with option 1 unless you pick another.",
+      "from": "testimonial-reels",
+      "time": "2026-12-08T19:49:55+05:30",
+      "options": [
+        "Sonali (Jan) + Akshay-Sheetal (Mar): old Airbnb guest videos in Paras's Testimonials folder, never edited",
+        "Dec circle guest on the red steps (C8159, 6 Dec, Delhi/Jaipur girl)",
+        "Both: old Airbnb guests AND the Dec circle girl"
+      ]
     }
   ]
 }
