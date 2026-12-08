@@ -1467,6 +1467,18 @@
         "B Bold letters",
         "C Paper card"
       ]
+    },
+    {
+      "id": "qnk3w0f",
+      "kind": "choice",
+      "question": "Roshni 11 clips have 'LET'S TALK LIFE · EP 03' at the top. Paras removed that text from the Pavan reels (3 Dec). Remove it here too?",
+      "context": "Removing it means rebuilding the 11 clips (about 1-2 hours of machine time, same look otherwise). Keeping it = team reviews now.",
+      "from": "roshni-podcast",
+      "time": "2026-12-08T20:03:52+05:30",
+      "options": [
+        "Yes, remove it",
+        "No, keep it"
+      ]
     }
   ]
 }
