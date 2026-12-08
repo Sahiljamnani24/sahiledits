@@ -1400,6 +1400,18 @@
         "Keep it (v9, you OK'd it)",
         "Remove it"
       ]
+    },
+    {
+      "id": "q9q8fr4",
+      "kind": "choice",
+      "question": "Roshni trailer is wide (16:9). For Instagram, make a tall 9:16 copy too?",
+      "context": "Wide works on YouTube. On IG a wide video shows small with bars.",
+      "from": "roshni-podcast",
+      "time": "2026-12-08T19:49:46+05:30",
+      "options": [
+        "No, post the wide one",
+        "Yes, make 9:16"
+      ]
     }
   ]
 }
