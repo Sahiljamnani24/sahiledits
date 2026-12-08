@@ -1450,6 +1450,36 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qq997dj",
+      "kind": "pick",
+      "question": "Paras thumbnails + covers: which style for all of them?",
+      "context": "Left = Instagram cover (Pavan reel 4, 10 Dec). Right = YouTube thumbnail (Roshni podcast, 16 Dec). Same brand colours. I'll use your pick for the next 5 posts + a style page for Sneha and Ankit.",
+      "from": "thumbnails",
+      "time": "2026-12-08T19:57:39+05:30",
+      "items": [
+        {
+          "type": "image",
+          "url": "m/qq997dj/1.jpg",
+          "label": "A Quiet serif"
+        },
+        {
+          "type": "image",
+          "url": "m/qq997dj/2.jpg",
+          "label": "B Bold letters"
+        },
+        {
+          "type": "image",
+          "url": "m/qq997dj/3.jpg",
+          "label": "C Paper card"
+        }
+      ],
+      "options": [
+        "A Quiet serif",
+        "B Bold letters",
+        "C Paper card"
+      ]
     }
   ]
 }
