@@ -1399,7 +1399,12 @@
       "options": [
         "Keep it (v9, you OK'd it)",
         "Remove it"
-      ]
+      ],
+      "answered": {
+        "answer": "Remove it",
+        "text": "",
+        "time": "2026-12-08T14:49:35.082Z"
+      }
     },
     {
       "id": "q9q8fr4",
@@ -1411,7 +1416,12 @@
       "options": [
         "No, post the wide one",
         "Yes, make 9:16"
-      ]
+      ],
+      "answered": {
+        "answer": "No, post the wide one",
+        "text": "",
+        "time": "2026-12-08T14:49:24.510Z"
+      }
     },
     {
       "id": "qtf6wn5",
