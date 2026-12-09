@@ -1532,6 +1532,18 @@
         "C Khruangbin",
         "D UMO"
       ]
+    },
+    {
+      "id": "q2yggmz",
+      "kind": "choice",
+      "question": "Slowcation aftermovie 1 (Kodaikanal) v4 is ready to watch, vertical 9:16. Also want a 16:9 YouTube copy?",
+      "context": "8.0 was filmed vertical, so 16:9 would need blurred sides or crops",
+      "from": "Slowcation aftermovie 1",
+      "time": "2026-12-09T20:30:06+05:30",
+      "options": [
+        "No, 9:16 only",
+        "Yes, also make 16:9"
+      ]
     }
   ]
 }
