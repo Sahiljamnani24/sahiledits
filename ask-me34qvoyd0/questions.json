@@ -1143,32 +1143,6 @@
       }
     },
     {
-      "id": "q5ke1zf",
-      "kind": "ok",
-      "question": "Start aftermovie 1 with Slowcation 8.0 Kodaikanal, this plan?",
-      "context": "",
-      "from": "Slowcation aftermovies",
-      "time": "2026-12-06T14:32:19+05:30",
-      "body": "Aftermovie 1 = Slowcation 8.0 Kodaikanal (24-28 Jun 2026).\nWhy: best footage (Swaraj camera, steady, sorted Day 1-5) + 75 min of guests talking on lapel mics on Day 5.\n\nPlan (about 80 s, 9:16):\n0:00 a guest's best line, face big (no title card)\n0:04 Day 1 circle on the grass, laughs\n0:12 writing letters\n0:20 morning stretch on the lawn\n0:30 sunrise walk + hilltop view (music lifts)\n0:44 grass, flowers, goats, the dog\n0:52 sharing circle, porch talk\n1:02 Day 5 forest walk\n1:12 a hug / smile\n1:18 hills + \"Take a break / before life breaks you.\"\nGuests' own words carry it. Hinglish word-by-word captions. Built in HyperFrames for you to check first.\n\nFull plan + list: Expansion/paras/2026-12 Slowcation aftermovies/",
-      "options": [
-        "OK, go",
-        "Change it"
-      ]
-    },
-    {
-      "id": "q2e4c5l",
-      "kind": "choice",
-      "question": "Aftermovie format? (8.0 was filmed vertical)",
-      "context": "",
-      "from": "Slowcation aftermovies",
-      "time": "2026-12-06T14:32:23+05:30",
-      "options": [
-        "9:16, about 80 s (IG + Shorts)",
-        "16:9 YouTube, 2-3 min",
-        "Both"
-      ]
-    },
-    {
       "id": "q30uujm",
       "kind": "choice",
       "question": "Music feel for aftermovie 1? (then I bring 3 real tracks)",
