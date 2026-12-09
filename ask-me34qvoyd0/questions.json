@@ -1518,6 +1518,46 @@
       "from": "thumbnails",
       "time": "2026-12-08T20:57:25+05:30",
       "options": []
+    },
+    {
+      "id": "qj6len6",
+      "kind": "pick",
+      "question": "Arossim reel 2 (Five Minutes from the Beach): which song? Same draft 3, only the song changes. Music sits quietly under Amit, a bit louder on the end card.",
+      "context": "Not on Drive. After your pick I render the final (25 fps, -14 LUFS) and wait for your OK.",
+      "from": "Arossim reel 2",
+      "time": "2026-12-09T19:42:19+05:30",
+      "items": [
+        {
+          "type": "video",
+          "url": "m/qj6len6/1.mp4",
+          "poster": "m/qj6len6/1.jpg",
+          "label": "A Tame Impala"
+        },
+        {
+          "type": "video",
+          "url": "m/qj6len6/2.mp4",
+          "poster": "m/qj6len6/2.jpg",
+          "label": "B Gorillaz"
+        },
+        {
+          "type": "video",
+          "url": "m/qj6len6/3.mp4",
+          "poster": "m/qj6len6/3.jpg",
+          "label": "C Khruangbin"
+        },
+        {
+          "type": "video",
+          "url": "m/qj6len6/4.mp4",
+          "poster": "m/qj6len6/4.jpg",
+          "label": "D UMO"
+        }
+      ],
+      "options": [
+        "A Tame Impala",
+        "B Gorillaz",
+        "C Khruangbin",
+        "D UMO"
+      ]
     }
   ]
 }
