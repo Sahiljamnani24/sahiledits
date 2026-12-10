@@ -1582,18 +1582,6 @@
       ]
     },
     {
-      "id": "q4g1o7p",
-      "kind": "choice",
-      "question": "Sneha wants a CTA on 2 Airbnb reels ('Send this' + '24 hours'). Which text?",
-      "context": "Same look as the H2-H4 reels with CTA: cream italic line at the bottom, last 3 seconds. The 'no booking CTA' rule is for Paras's own reels; the Airbnb page reels already have booking lines.",
-      "from": "Paras Airbnb CTA",
-      "time": "2026-12-10T20:52:20+05:30",
-      "options": [
-        "Same as the other Airbnb reels: 'Book your Goa stay now.' on Send this, 'Your next Goa stay awaits. BOOK NOW' on 24 hours",
-        "'Comment SLOW for more details' on both"
-      ]
-    },
-    {
       "id": "q6jpsot",
       "kind": "ok",
       "question": "Coach Wisba YouTube: post Pavan reels 1, 2, 3 as Shorts with these titles? (Reel 4 is not on Instagram today, so I left it out.)",
