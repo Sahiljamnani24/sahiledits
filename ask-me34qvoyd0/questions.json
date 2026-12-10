@@ -1595,7 +1595,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, send it",
+        "text": "",
+        "time": "2026-12-10T15:58:50.998Z"
+      }
     }
   ]
 }
