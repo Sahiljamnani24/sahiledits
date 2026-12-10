@@ -1544,6 +1544,18 @@
         "No, 9:16 only",
         "Yes, also make 16:9"
       ]
+    },
+    {
+      "id": "q4uv0gi",
+      "kind": "choice",
+      "question": "Sneha wants a logo on Glimpse, Not only for broken, Find your people, Stay sane. Which logo? Please also put the logo file in your Mac Downloads (or WhatsApp it to yourself). I will not redraw it.",
+      "context": "No logo file is on any drive.",
+      "from": "Paras Sneha notes",
+      "time": "2026-12-10T20:46:29+05:30",
+      "options": [
+        "Swakaash flower",
+        "Slow Live with Paras"
+      ]
     }
   ]
 }
