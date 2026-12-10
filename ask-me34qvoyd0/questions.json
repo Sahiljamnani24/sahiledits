@@ -1567,7 +1567,12 @@
       "options": [
         "Same look as the end quote text",
         "Smaller line under the quote"
-      ]
+      ],
+      "answered": {
+        "answer": "Same look as the end quote text",
+        "text": "",
+        "time": "2026-12-10T15:57:40.722Z"
+      }
     },
     {
       "id": "q6jpsot",
