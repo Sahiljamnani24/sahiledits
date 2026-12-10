@@ -1592,6 +1592,19 @@
         "Same as the other Airbnb reels: 'Book your Goa stay now.' on Send this, 'Your next Goa stay awaits. BOOK NOW' on 24 hours",
         "'Comment SLOW for more details' on both"
       ]
+    },
+    {
+      "id": "qkve9x4",
+      "kind": "choice",
+      "question": "Slowcation 1.0 aftermovie: no 1.0 video exists on any Drive. What do I do?",
+      "context": "1.0 = Old Manali, before Jan 2025 (website). Jan 2025 clips are GOA (GPS) and YouTube calls that trip 2.0. Team msg C is in ASK_TEAM_FOOTAGE.txt",
+      "from": "Slowcation aftermovie 1.0",
+      "time": "2026-12-10T20:56:14+05:30",
+      "options": [
+        "Wait. I send team msg C for 1.0 clips",
+        "Use Goa Jan 2025 clips (Swakaash calls it 2.0, ~2 min)",
+        "Use Old Manali Mar 2025 clips (~3.0, ~30 clips)"
+      ]
     }
   ]
 }
