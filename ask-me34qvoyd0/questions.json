@@ -1570,18 +1570,6 @@
       ]
     },
     {
-      "id": "qop8lwv",
-      "kind": "choice",
-      "question": "Sneha fixes ready in Chrome (4 tabs). Letters: end says 'Comment SLOW for more details'. What Slow Live: 8/10/11/1 numbers; music no longer jumps up at 0:29 after 'exhausted'. Stay sane: same music jump fixed at 0:41 + 0:43. Feel it: background noise removed. OK to render?",
-      "context": "",
-      "from": "Paras Sneha notes",
-      "time": "2026-12-10T20:51:59+05:30",
-      "options": [
-        "OK, render all 4",
-        "Not yet, I have notes"
-      ]
-    },
-    {
       "id": "q6jpsot",
       "kind": "ok",
       "question": "Coach Wisba YouTube: post Pavan reels 1, 2, 3 as Shorts with these titles? (Reel 4 is not on Instagram today, so I left it out.)",
