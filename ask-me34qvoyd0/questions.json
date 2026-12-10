@@ -1543,7 +1543,12 @@
       "options": [
         "No, 9:16 only",
         "Yes, also make 16:9"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, also make 16:9",
+        "text": "",
+        "time": "2026-12-10T15:58:27.254Z"
+      }
     },
     {
       "id": "q4uv0gi",
