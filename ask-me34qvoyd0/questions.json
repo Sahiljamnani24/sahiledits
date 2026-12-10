@@ -1618,6 +1618,15 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qgxfedk",
+      "kind": "text",
+      "question": "Testimonial B, shot at 0:20: which number (1-15)? The 15 moving options are open in Chrome on your Mac (tab 'shot at 0:20 - pick a number').",
+      "context": "Each clip is the exact 3.5 s that would go in. None is used in reel A, B or Airbnb Reel 2/3. #2-#4 = same bed as B's last shot.",
+      "from": "Testimonial B notes",
+      "time": "2026-12-10T21:04:07+05:30",
+      "options": []
     }
   ]
 }
