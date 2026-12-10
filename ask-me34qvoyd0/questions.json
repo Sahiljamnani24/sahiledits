@@ -1556,6 +1556,18 @@
         "Swakaash flower",
         "Slow Live with Paras"
       ]
+    },
+    {
+      "id": "qv77qrk",
+      "kind": "choice",
+      "question": "Sneha: 'Comment SLOW for more details' at the end (Letters, Not only for broken, Find your people). How should it look?",
+      "context": "",
+      "from": "Paras Sneha notes",
+      "time": "2026-12-10T20:46:33+05:30",
+      "options": [
+        "Same look as the end quote text",
+        "Smaller line under the quote"
+      ]
     }
   ]
 }
