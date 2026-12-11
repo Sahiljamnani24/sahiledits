@@ -1613,6 +1613,19 @@
         "Roshni first (Wed 16 Dec), Sam after",
         "Sam first (all Sam on YouTube, then Sam on Instagram), Roshni after"
       ]
+    },
+    {
+      "id": "qfwt4m3",
+      "kind": "ok",
+      "question": "Coach Wisba YouTube: OK to post Pavan reels 1-3 now, and 4, 5, 6 on 12, 13, 14 Dec at 11:30 (same time as Instagram)?",
+      "context": "",
+      "from": "pavan-youtube",
+      "time": "2026-12-11T22:30:24+05:30",
+      "body": "Coach Wisba YouTube Shorts. Description = your Instagram caption + full episode link. All Public.\n\nNOW (already on Instagram):\n1. No Phone. No Laptop. | Pavan Belagatti | Let’s Talk Life\n2. We Were Taught to Take, Never to Give | Pavan Belagatti | Let’s Talk Life\n3. Your 0.5% Can Be Someone’s 100% | Pavan Belagatti | Let’s Talk Life\n\nSAME DAY AS INSTAGRAM, 11:30 am:\n4. (Sat 12 Dec) What I’d Tell Myself at 20 | Pavan Belagatti | Let’s Talk Life\n5. (Sun 13 Dec) Talk to More People | Pavan Belagatti | Let’s Talk Life\n6. (Mon 14 Dec) His Father Never Missed a Day | Pavan Belagatti | Let’s Talk Life",
+      "options": [
+        "OK, send it",
+        "No"
+      ]
     }
   ]
 }
