@@ -1616,7 +1616,12 @@
       "options": [
         "OK, render + upload",
         "Not yet, I have notes"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, render + upload",
+        "text": "",
+        "time": "2026-12-12T10:57:58.969Z"
+      }
     },
     {
       "id": "qtp8gpc",
