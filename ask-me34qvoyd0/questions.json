@@ -1604,7 +1604,12 @@
       "options": [
         "OK, send it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "OK, send it",
+        "text": "",
+        "time": "2026-12-12T10:58:12.203Z"
+      }
     },
     {
       "id": "qnihcbm",
