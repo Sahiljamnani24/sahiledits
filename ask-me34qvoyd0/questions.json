@@ -1628,7 +1628,12 @@
       "options": [
         "Open WhatsApp in my Chrome for 1 min",
         "I'll paste them (Other)"
-      ]
+      ],
+      "answered": {
+        "answer": "Open WhatsApp in my Chrome for 1 min",
+        "text": "",
+        "time": "2026-12-12T10:57:51.794Z"
+      }
     },
     {
       "id": "qmu2qiq",
