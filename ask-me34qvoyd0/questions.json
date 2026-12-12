@@ -1629,6 +1629,19 @@
         "Open WhatsApp in my Chrome for 1 min",
         "I'll paste them (Other)"
       ]
+    },
+    {
+      "id": "qmu2qiq",
+      "kind": "choice",
+      "question": "You also said 'guest' and 'cave'. Want an extra video?",
+      "context": "",
+      "from": "sneha-group-videos",
+      "time": "2026-12-12T16:09:28+05:30",
+      "options": [
+        "No, only Sneha's 3-4",
+        "Yes, +1 Cave video",
+        "Yes, +1 guest video"
+      ]
     }
   ]
 }
