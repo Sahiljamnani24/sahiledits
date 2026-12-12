@@ -1485,15 +1485,6 @@
       }
     },
     {
-      "id": "qisl6d9",
-      "kind": "text",
-      "question": "Let's Talk Life logo: paste a Drive or Canva link to the real logo file (PNG, no background). If you don't have it, write: use yours",
-      "context": "Not on Paras's Drive or any of our drives. For now I cleaned up the copy from the EP02 thumbnail. If Sneha has it, forward her: Hi Sneha, can you send me the Let's Talk Life logo? PNG with no background, or the Canva link",
-      "from": "thumbnails",
-      "time": "2026-12-08T20:57:25+05:30",
-      "options": []
-    },
-    {
       "id": "qj6len6",
       "kind": "pick",
       "question": "Arossim reel 2 (Five Minutes from the Beach): which song? Same draft 3, only the song changes. Music sits quietly under Amit, a bit louder on the end card.",
