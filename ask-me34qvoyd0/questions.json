@@ -1614,32 +1614,6 @@
         "OK, send it",
         "No"
       ]
-    },
-    {
-      "id": "qaql7i8",
-      "kind": "choice",
-      "question": "Which Airbnb reel should I make again from scratch?",
-      "context": "Send this = 14 s mood reel, CTA added 10 Dec. 24 hours = the clock reel you said is great.",
-      "from": "Airbnb reel remake",
-      "time": "2026-12-12T13:22:02+05:30",
-      "options": [
-        "Send this (Book your Goa stay now)",
-        "24 hours (clock reel)",
-        "Another one"
-      ]
-    },
-    {
-      "id": "q9y9u8l",
-      "kind": "choice",
-      "question": "Send this reel: which new style?",
-      "context": "Studied 8 'send this' stay reels. Top ones (148K, 132K likes) = 9-13 s, golden light, one tiny line, NO 'book now' on screen. Old A1 was grey + salesy CTA.",
-      "from": "Airbnb reel remake",
-      "time": "2026-12-12T13:29:15+05:30",
-      "options": [
-        "1. Take me here: 10 s, 6 golden house shots, tiny line, end 'Send this to the one you'd come here with'",
-        "2. Guest message: a real guest review as a text bubble over the house, end 'Send this to someone who needs this'",
-        "3. One long shot: up the red steps into the house, tiny line 'you, me and a quiet house in Anjuna?'"
-      ]
     }
   ]
 }
