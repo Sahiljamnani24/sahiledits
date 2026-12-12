@@ -1614,6 +1614,19 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qaql7i8",
+      "kind": "choice",
+      "question": "Which Airbnb reel should I make again from scratch?",
+      "context": "Send this = 14 s mood reel, CTA added 10 Dec. 24 hours = the clock reel you said is great.",
+      "from": "Airbnb reel remake",
+      "time": "2026-12-12T13:22:02+05:30",
+      "options": [
+        "Send this (Book your Goa stay now)",
+        "24 hours (clock reel)",
+        "Another one"
+      ]
     }
   ]
 }
