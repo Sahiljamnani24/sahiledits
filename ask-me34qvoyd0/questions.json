@@ -1605,6 +1605,18 @@
         "OK, send it",
         "No"
       ]
+    },
+    {
+      "id": "qnihcbm",
+      "kind": "choice",
+      "question": "No logo, done. Retreats + Find your people: 'Comment SLOW for more details' added under the end quote, same look (open in Chrome, look at the last 3 s). Nothing else changed. OK to render + upload?",
+      "context": "",
+      "from": "Paras Sneha notes",
+      "time": "2026-12-12T16:07:24+05:30",
+      "options": [
+        "OK, render + upload",
+        "Not yet, I have notes"
+      ]
     }
   ]
 }
