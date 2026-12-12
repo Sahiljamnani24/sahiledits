@@ -1657,6 +1657,19 @@
         "Yes, +1 Cave video",
         "Yes, +1 guest video"
       ]
+    },
+    {
+      "id": "qdblzfz",
+      "kind": "choice",
+      "question": "Sneha sent nothing today. Her last: 11 Dec = Visba sheet (dates + post links, no video). 7 Dec = NADA sound retreat carousel text (2-3 Jan, Swakaash Home). Which one do you mean?",
+      "context": "Read her group 'Social Media Team - Swakaash' and 'Swakaash x Navara'",
+      "from": "sneha-group-videos",
+      "time": "2026-12-12T16:29:49+05:30",
+      "options": [
+        "NADA retreat: make 3-4 promo videos",
+        "Visba sheet: just fill dates + links",
+        "Something else (Other: tell me)"
+      ]
     }
   ]
 }
