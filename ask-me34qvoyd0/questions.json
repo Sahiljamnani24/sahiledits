@@ -1644,6 +1644,18 @@
         "text": "",
         "time": "2026-12-12T10:57:51.794Z"
       }
+    },
+    {
+      "id": "q85ylk8",
+      "kind": "choice",
+      "question": "Old Paras copies still loose in your Drive (Prabin pod v2+v3, old Pavan EP02 + reels, sam's pod clips, paras's out, Nov previews 'not for Paras', Slow Live Sep raw 12 GB). Move them too?",
+      "context": "New edits are being moved into Sahil Edits now",
+      "from": "drive-sahil-edit",
+      "time": "2026-12-13T21:23:52+05:30",
+      "options": [
+        "Yes, into Sahil Edits/Old versions",
+        "No, leave them"
+      ]
     }
   ]
 }
