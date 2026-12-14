@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>One Idea</title>
+<meta name="theme-color" content="#f5f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="One Idea">
+<style>
+@font-face{font-family:"Bricolage";src:url(../fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --bg:#f5f1ea;--card:#fffdf9;--ink:#1d1b18;--muted:#6b645a;--faint:#9a9286;--line:#e6dfd3;
+  --accent:#e4572e;--accent-soft:#fbe4da;--good:#2f7d4f;--good-soft:#e0f0e6;--warn-soft:#fbeed8;
+  --shadow:0 1px 2px rgba(40,30,20,.05),0 8px 24px rgba(40,30,20,.06);--r:18px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#14120f;--card:#1d1a16;--ink:#f3eee6;--muted:#a59c8f;--faint:#7a7266;--line:#2f2a24;
+  --accent:#f06a40;--accent-soft:#3a2219;--good:#4fb37a;--good-soft:#17301f;--warn-soft:#33270f;--shadow:none}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Inter Tight",system-ui,-apple-system,sans-serif;padding-bottom:calc(88px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.display{font-family:"Bricolage","Inter Tight",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.12;margin:0;font-weight:700}
+p{margin:.5em 0}
+.wrap{max-width:560px;margin:0 auto;padding:4px 16px 24px}
+header.top{display:flex;align-items:baseline;justify-content:space-between;padding:calc(16px + env(safe-area-inset-top)) 20px 2px;max-width:560px;margin:0 auto}
+.brand{font-family:"Bricolage",system-ui,sans-serif;font-weight:800;font-size:23px;letter-spacing:-.03em}
+.brand i{font-style:normal;color:var(--accent)}
+#today{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin:12px 0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)}.small{font-size:14.5px}.tiny{font-size:12.5px}.center{text-align:center}
+.btn{appearance:none;border:0;border-radius:14px;padding:12px 16px;font:650 16px/1.2 "Inter Tight",system-ui,sans-serif;cursor:pointer;background:var(--ink);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;text-decoration:none;transition:transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.accent{background:var(--accent);color:#fff}
+.btn.good{background:var(--good);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.soft{background:var(--accent-soft);color:var(--accent)}
+.btn.block{width:100%;display:flex}
+.btn.sm{min-height:38px;padding:8px 13px;font-size:14px;border-radius:11px}
+.btn.urge{background:transparent;color:var(--accent);border:2px dashed var(--accent);font-size:17px;min-height:56px}
+.link{background:none;border:0;color:var(--accent);font:650 14px "Inter Tight",system-ui,sans-serif;padding:8px 0;cursor:pointer}
+.row{display:flex;gap:10px}.row>*{flex:1;min-width:0}
+input,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;min-height:48px}
+textarea{resize:vertical;min-height:72px}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;min-height:0;padding:0;margin:0;accent-color:var(--accent);flex:none}
+label.field{display:block;margin:12px 0 0}
+label.field>span,.field-l{display:block;font-size:14px;font-weight:650;margin-bottom:6px}
+.field-l{margin:14px 0 0}
+.opt{display:flex;gap:10px;align-items:center;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;margin-top:8px;cursor:pointer;font-size:15px}
+.hero h2{font-size:31px;margin:8px 0 8px;overflow-wrap:anywhere}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:99px;font-size:13px;font-weight:650;background:var(--bg);border:1px solid var(--line)}
+.chip.late{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.chip.ok{background:var(--good-soft);color:var(--good);border-color:transparent}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:16px 0 6px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .5s}
+.next{background:var(--bg);border-radius:14px;padding:14px;margin-top:14px}
+.next .t{font-family:"Bricolage",system-ui,sans-serif;font-size:21px;font-weight:650;margin:4px 0 12px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.steps{list-style:none;margin:6px 0 0;padding:0}
+.steps li{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:0}
+.check{width:28px;height:28px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;flex:none;background:transparent;cursor:pointer;padding:0;color:#fff}
+.check.on{background:var(--good);border-color:var(--good)}
+.steps .st{flex:1;overflow-wrap:anywhere}
+.steps li.done .st{text-decoration:line-through;color:var(--faint)}
+.x{background:none;border:0;color:var(--faint);font-size:22px;line-height:1;cursor:pointer;min-width:40px;min-height:40px}
+.rule{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rule:last-of-type{border-bottom:0}
+.if{font-weight:800;color:var(--accent)}
+.rule.big{font-size:16.5px;background:var(--bg);border-radius:12px;padding:14px;border:0;margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.stat{background:var(--bg);border-radius:14px;padding:12px}
+.stat b{display:block;font-family:"Bricolage",system-ui,sans-serif;font-size:27px;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted)}
+.banner{background:var(--accent);color:#fff;border-radius:var(--r);padding:15px 16px;margin:12px 0;display:flex;gap:12px;align-items:center}
+.banner .btn{background:#fff;color:var(--accent);flex:none}
+.idea{padding:14px 0;border-bottom:1px solid var(--line)}
+.idea:last-child{border-bottom:0}
+.idea .it{font-weight:650;overflow-wrap:anywhere}
+.ok{color:var(--good);font-weight:650}
+.heat{display:flex;gap:6px;margin-top:8px}
+.heat button{flex:1;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 16px "Inter Tight",system-ui,sans-serif;cursor:pointer}
+.heat button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.heat-l{display:flex;justify-content:space-between;margin-top:4px}
+.warn{background:var(--warn-soft);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:14.5px}
+.warn p{margin:0 0 10px}
+.presets{display:flex;gap:8px;justify-content:center;margin:12px 0 2px}
+.pill{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:8px 16px;font:650 14px "Inter Tight",system-ui,sans-serif;cursor:pointer;min-height:40px}
+.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ring{position:relative;width:240px;height:240px;margin:10px auto}
+.ring svg{transform:rotate(-90deg);display:block}
+.ring .time{position:absolute;inset:0;display:grid;place-items:center;font-family:"Bricolage",system-ui,sans-serif;font-size:58px;font-weight:650;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+#arc{transition:stroke-dashoffset .3s linear}
+.week{display:flex;align-items:flex-end;gap:8px;height:96px;margin-top:10px}
+.week div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%}
+.week i{width:100%;background:var(--accent);border-radius:6px 6px 3px 3px;min-height:3px}
+.week span{font-size:11.5px;color:var(--faint)}
+.week b{font-weight:650;color:var(--muted)}
+details.sci{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin:10px 0;box-shadow:var(--shadow)}
+details.sci summary{list-style:none;padding:16px 18px;cursor:pointer;display:flex;gap:12px;align-items:flex-start}
+details.sci summary::-webkit-details-marker{display:none}
+details.sci[open] summary{padding-bottom:8px}
+.num{font-family:"Bricolage",system-ui,sans-serif;font-weight:800;color:var(--accent);font-size:19px;min-width:24px;line-height:1.3}
+details.sci .body{padding:0 18px 16px 54px}
+.src{font-size:12.5px;color:var(--muted);border-left:3px solid var(--accent);padding-left:10px;margin-top:10px}
+ol.how{margin:10px 0 0;padding-left:22px}ol.how li{margin:6px 0}
+.wall{list-style:none;padding:0;margin:8px 0 0}
+.wall li{padding:10px 0;border-bottom:1px solid var(--line)}
+.wall li:last-child{border-bottom:0}
+.wall b{display:block;overflow-wrap:anywhere}
+.q{padding:14px 0;border-bottom:1px solid var(--line)}
+.q .qt{font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pr{position:relative}
+.pr input{position:absolute;opacity:0;width:1px;height:1px}
+.pr span{display:inline-block;padding:8px 12px;border:1.5px solid var(--line);border-radius:99px;font-size:14px;cursor:pointer}
+.pr input:checked+span{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pr input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:4px 6px calc(4px + env(safe-area-inset-bottom));z-index:20}
+nav.tabs .in{display:flex;max-width:560px;margin:0 auto}
+nav.tabs button{flex:1;background:none;border:0;color:var(--faint);font:650 11.5px "Inter Tight",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 0;cursor:pointer;min-height:54px}
+nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs button.on{color:var(--accent)}
+.ov{position:fixed;inset:0;background:rgba(20,15,10,.5);display:flex;align-items:flex-end;justify-content:center;z-index:50;animation:fade .2s}
+.sheet{background:var(--card);width:100%;max-width:560px;border-radius:24px 24px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;animation:up .25s ease-out}
+.sheet h3{font-size:25px;margin:6px 0 8px}
+@media (min-width:700px){.ov{align-items:center}.sheet{border-radius:24px}}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+@keyframes fade{from{opacity:0}}
+.celebrate{text-align:center;padding:6px 0 4px}
+.burst{width:92px;height:92px;border-radius:50%;background:var(--good);color:#fff;display:grid;place-items:center;margin:6px auto 14px;animation:pop .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%) translateY(-16px);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-weight:650;font-size:14.5px;opacity:0;transition:.25s;z-index:60;width:max-content;max-width:90vw;text-align:center;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">One Idea<i>.</i></div><div id="today"></div></header>
+<main class="wrap" id="view"></main>
+<nav class="tabs" aria-label="Sections"><div class="in">
+  <button data-act="go" data-tab="now"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Now</button>
+  <button data-act="go" data-tab="ideas"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.3.8 2.4h6c0-1.1.2-1.8.8-2.4A6 6 0 0 0 12 3z"/></svg>Ideas</button>
+  <button data-act="go" data-tab="focus"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2h5"/></svg>Focus</button>
+  <button data-act="go" data-tab="learn"><svg viewBox="0 0 24 24"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg>Science</button>
+  <button data-act="go" data-tab="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Me</button>
+</div></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="restore" accept=".json,application/json" hidden>
+
+<script>
+'use strict';
+const KEY = 'oneidea.v1';
+const DAY = 864e5;
+const DEF = {
+  v: 1, tab: 'now', current: null, ideas: [], done: [], killed: [], urges: [], focus: [],
+  rules: null, timer: null, check: null, lastReview: null,
+  settings: { reviewDay: 0, reviewTime: '20:00', deadlineDay: 0, deadlineTime: '19:00', coolDays: 3, buddy: '' }
+};
+const REEL = ['Write the hook (first line)', 'Write the rest of the script', 'Shoot it', 'Rough cut', 'Captions and music', 'Make the cover', 'Post it'];
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const SH = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const CHECK = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CHECK_BIG = CHECK.replace(/width="16" height="16"/, 'width="46" height="46"');
+
+// ---------- science (every claim here is from the named study) ----------
+const SCI = [
+  { t: 'Work on one idea at a time',
+    d: 'Only one idea is "in progress". Every other idea waits in the parking lot.',
+    w: 'When you switch tasks, part of your mind stays stuck on the old one ("attention residue"), so the new work gets worse too. Every switch also costs time to get back up to speed.',
+    s: 'Leroy 2009, Organizational Behavior and Human Decision Processes · Rubinstein, Meyer & Evans 2001, Journal of Experimental Psychology' },
+  { t: 'Write the new idea down, with a day to look at it',
+    d: 'Tap the ⚡ button or open Ideas. One line. It gets a review day.',
+    w: 'An unfinished goal keeps popping back into your head and steals focus. Making a plan for when you will deal with it made those thoughts stop in experiments.',
+    s: 'Masicampo & Baumeister 2011, Journal of Personality and Social Psychology' },
+  { t: 'New always feels better. That is your brain, not the idea.',
+    d: 'When the next idea feels amazing, say to yourself: "that is the new-thing feeling".',
+    w: 'Newness by itself switches on the brain\'s reward (dopamine) area. Your current idea has lost its newness; the next one has not. So the next one feels better even when it is not.',
+    s: 'Bunzeck & Düzel 2006, Neuron' },
+  { t: 'Let the excitement cool before you judge',
+    d: 'New ideas cool down for a few days. On review day you rate them again, calm.',
+    w: 'When we are excited we cannot imagine feeling different later, so we over-rate what we want right now. Judge ideas in a calm state.',
+    s: 'Loewenstein 2005, Health Psychology (the "hot–cold empathy gap")' },
+  { t: 'Decide your "if-then" moves in advance',
+    d: 'Keep 3 or 4 rules like "If I get bored, then I do 10 more minutes". They sit on your Now page.',
+    w: 'Across 94 studies, people who made if-then plans reached their goals clearly more often (a medium-to-large effect). The choice is made before the urge comes.',
+    s: 'Gollwitzer & Sheeran 2006, Advances in Experimental Social Psychology (d = 0.65)' },
+  { t: 'Ride the urge, don\'t obey it',
+    d: 'When the urge hits, do not fight it and do not follow it. Do 10 minutes on the next small step.',
+    w: 'An urge rises and falls like a wave. Smokers taught to "surf" urges like this smoked fewer cigarettes a week later. The same method is used for other urges.',
+    s: 'Bowen & Marlatt 2009, Psychology of Addictive Behaviors' },
+  { t: 'Draw a clear finish line',
+    d: 'Write what "done" means: "posted on Instagram", not "work on content".',
+    w: 'In many studies, specific goals beat "just do your best".',
+    s: 'Locke & Latham 2002, American Psychologist' },
+  { t: 'Cut it into small steps and watch the bar fill',
+    d: 'Steps of under an hour. Tick them off. Watch the progress bar grow.',
+    w: 'People speed up as they get closer to a goal (the "goal gradient"). And small wins on meaningful work were the biggest daily boost to motivation in a study of 12,000 diary entries.',
+    s: 'Kivetz, Urminsky & Zheng 2006, Journal of Marketing Research · Amabile & Kramer 2011, The Progress Principle' },
+  { t: 'Use a real deadline',
+    d: 'Every idea gets a date and a time. Default: Sunday 7 pm.',
+    w: 'Deadlines cut delay. In the study, firm deadlines set by someone else worked better than deadlines people set for themselves.',
+    s: 'Ariely & Wertenbroch 2002, Psychological Science' },
+  { t: 'Track it, and tell someone',
+    d: 'Use the steps and stats here. On review day, send your promise to one friend.',
+    w: 'A review of 138 studies: checking your progress helps you reach goals, and it helps more when you write it down or share it with others.',
+    s: 'Harkin et al. 2016, Psychological Bulletin' },
+  { t: 'Missed a week? Start fresh on Monday',
+    d: 'Do not quit the system. Pick one idea and start again from the new week.',
+    w: 'People are more likely to start working on goals right after "fresh start" dates, like a new week or a new month.',
+    s: 'Dai, Milkman & Riis 2014, Management Science' },
+  { t: 'Give it about 2 months',
+    d: 'Do the weekly review every week for about 10 weeks. Then it runs on autopilot.',
+    w: 'New habits took a median of 66 days to become automatic (anywhere from 18 to 254 days).',
+    s: 'Lally et al. 2010, European Journal of Social Psychology' },
+  { t: 'If it has been like this all your life, get checked',
+    d: 'Take the 6-question self-check in Me. If it says so, see a psychiatrist.',
+    w: 'Adult ADHD is common and treatable. In a trial, adults who got CBT coaching plus medicine did better than adults who got medicine plus relaxation lessons.',
+    s: 'Kessler et al. 2005, Psychological Medicine (the WHO ASRS screen) · Safren et al. 2010, JAMA' }
+];
+
+// WHO ASRS v1.1 Part A, in plain words (same meaning, same scoring). Past 6 months.
+const ASRS = [
+  'How often do you struggle to finish the last small details of a project, after the hard part is done?',
+  'How often is it hard to get things in order when a task needs planning?',
+  'How often do you forget appointments or things you promised to do?',
+  'When a task needs a lot of thinking, how often do you avoid it or put off starting?',
+  'How often do you fidget with your hands or feet when you have to sit for a long time?',
+  'How often do you feel too active, like you have to keep doing things, as if driven by a motor?'
+];
+const OPTS = ['Never', 'Rarely', 'Sometimes', 'Often', 'Very often'];
+
+// ---------- state ----------
+const clone = o => JSON.parse(JSON.stringify(o));
+function load() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (s && s.v === 1) return Object.assign(clone(DEF), s, { settings: Object.assign({}, DEF.settings, s.settings || {}) });
+  } catch (e) {}
+  return clone(DEF);
+}
+let S = load();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('Could not save. Is storage full?'); } }
+
+// ---------- helpers ----------
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const p2 = n => String(n).padStart(2, '0');
+function fmtDate(t) { const d = new Date(t); return `${SH[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`; }
+function fmtTime(t) { const d = new Date(t); let h = d.getHours(); const m = d.getMinutes(); const ap = h >= 12 ? 'pm' : 'am'; h = h % 12 || 12; return m ? `${h}:${p2(m)} ${ap}` : `${h} ${ap}`; }
+const fmtWhen = t => `${fmtDate(t)}, ${fmtTime(t)}`;
+function timeOn(dayTs, hhmm) { const [h, m] = hhmm.split(':').map(Number); const d = new Date(dayTs); d.setHours(h, m, 0, 0); return d.getTime(); }
+function nextAt(day, hhmm, aheadMs) {
+  const now = Date.now(); const d = new Date(timeOn(now, hhmm));
+  d.setDate(d.getDate() + ((day - d.getDay() + 7) % 7));
+  while (d.getTime() <= now + (aheadMs || 0)) d.setDate(d.getDate() + 7);
+  return d.getTime();
+}
+const nextDeadline = () => nextAt(S.settings.deadlineDay, S.settings.deadlineTime, 12 * 36e5);
+const nextReview = () => nextAt(S.settings.reviewDay, S.settings.reviewTime, 0);
+function span(ms) {
+  const a = Math.abs(ms), d = Math.floor(a / DAY), h = Math.floor(a % DAY / 36e5), m = Math.floor(a % 36e5 / 6e4);
+  if (d) return `${d} day${d > 1 ? 's' : ''} ${h} h`;
+  if (h) return `${h} h ${m} min`;
+  return `${m} min`;
+}
+function ago(t) { const d = Math.floor((startOfDay() - startOfDay(t)) / DAY); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : `${d} days ago`; }
+function startOfDay(t) { const d = t ? new Date(t) : new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); }
+function weekStart(t) { const d = new Date(t || Date.now()); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return d.getTime(); }
+function toLocalInput(t) { const d = new Date(t); return `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}T${p2(d.getHours())}:${p2(d.getMinutes())}`; }
+const val = (f, n) => (f.elements[n] ? String(f.elements[n].value).trim() : '');
+const nextStep = () => S.current ? S.current.steps.find(s => !s.done) : null;
+const heatOf = i => (i.heatNow != null ? i.heatNow : i.heat);
+const isReady = i => Date.now() - i.created >= S.settings.coolDays * DAY;
+const sumFocus = (from, to) => S.focus.filter(x => x.at >= from && x.at < (to || Infinity)).reduce((a, x) => a + x.min, 0);
+const urgesBeaten = from => S.urges.filter(u => u.beaten && u.at >= (from || 0)).length;
+function streak() {
+  const weeks = new Set(S.done.map(d => weekStart(d.finished)));
+  let w = weekStart(); if (!weeks.has(w)) w = weekStart(w - DAY);
+  let n = 0; while (weeks.has(w)) { n++; w = weekStart(w - DAY); }
+  return n;
+}
+function isReviewDue() {
+  if (new Date().getDay() === S.settings.reviewDay && !(S.lastReview && S.lastReview >= startOfDay())) return true;
+  return !!(S.lastReview && Date.now() - S.lastReview > 8 * DAY);
+}
+function defaultRules() {
+  const rv = `${DAYS[S.settings.reviewDay]} ${fmtTime(timeOn(Date.now(), S.settings.reviewTime))}`;
+  return [
+    { if: 'a new idea pops up while I work', then: 'I write it in Ideas and go straight back' },
+    { if: 'I feel bored with my idea', then: 'I do 10 more minutes on the next small step' },
+    { if: 'I want to quit my idea', then: `I wait till review day and decide then` },
+    { if: `it is ${rv}`, then: 'I review my ideas and pick the next one' }
+  ];
+}
+const rules = () => (S.rules && S.rules.length ? S.rules : defaultRules());
+const ruleHtml = (r, big) => `<div class="rule${big ? ' big' : ''}"><span class="if">If</span> ${esc(r.if)}, <span class="if">then</span> ${esc(r.then)}.</div>`;
+function heatPicker(name, v) {
+  v = v || 3;
+  return `<div class="heat">${[1, 2, 3, 4, 5].map(n => `<button type="button" class="${n === v ? 'on' : ''}" data-act="heat" data-v="${n}" aria-label="${n} of 5">${n}</button>`).join('')}<input type="hidden" name="${name}" value="${v}"></div><div class="tiny muted heat-l"><span>meh</span><span>very excited</span></div>`;
+}
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+
+// ---------- modal ----------
+let pending = null;
+function modal(html) {
+  closeModal(true);
+  const ov = document.createElement('div'); ov.className = 'ov'; ov.id = 'ov';
+  ov.innerHTML = `<div class="sheet" role="dialog" aria-modal="true">${html}</div>`;
+  ov.addEventListener('click', e => { if (e.target === ov) closeModal(); });
+  document.body.appendChild(ov); document.body.style.overflow = 'hidden';
+}
+function closeModal(keep) { const o = $('#ov'); if (o) o.remove(); if (!keep) document.body.style.overflow = ''; }
+function ask(title, text, yes, fn) {
+  modal(`<h3>${title}</h3><p class="muted">${text}</p><div class="row" style="margin-top:16px"><button class="btn ghost" data-act="close">Cancel</button><button class="btn accent" data-act="yes">${yes}</button></div>`);
+  pending = fn;
+}
+
+// ---------- views ----------
+function render() {
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === S.tab));
+  $('#today').textContent = fmtDate(Date.now());
+  $('#view').innerHTML = ({ now: vNow, ideas: vIdeas, focus: vFocus, learn: vLearn, me: vMe }[S.tab] || vNow)();
+  if (S.tab === 'focus') tick();
+}
+
+function countdown(c) { const ms = c.deadline - Date.now(); return ms >= 0 ? `${span(ms)} left` : `Late by ${span(ms)}`; }
+
+function vNow() {
+  let h = '';
+  if (isReviewDue()) h += `<div class="banner"><div style="flex:1"><b>It's review day.</b><div class="small" style="opacity:.92">5 minutes: look at your ideas, pick one.</div></div><button class="btn sm" data-act="review">Start</button></div>`;
+  const c = S.current;
+  if (!c) {
+    h += `<div class="card hero"><div class="eyebrow">Your one idea</div><h2>Nothing in progress</h2>
+      <p class="muted">Pick ONE idea, small enough to finish by ${fmtWhen(nextDeadline())}. Nothing new starts until it is posted or killed.</p>
+      ${S.ideas.length ? `<button class="btn soft block" data-act="go" data-tab="ideas" style="margin-top:12px">Pick from your ${S.ideas.length} parked idea${S.ideas.length > 1 ? 's' : ''}</button>` : ''}
+      <button class="btn accent block" data-act="new" style="margin-top:10px">Start a new idea</button></div>`;
+    if (!S.done.length) h += `<div class="card"><div class="eyebrow">How it works</div><ol class="how">
+      <li><b>One idea.</b> Write what "done" means and a deadline.</li>
+      <li><b>Small steps.</b> Do the next one. Use the Focus timer.</li>
+      <li><b>New idea or bored?</b> Tap ⚡. Park it, then 10 more minutes.</li>
+      <li><b>Review day:</b> look at parked ideas when calm, pick the next one, tell a friend.</li></ol>
+      <button class="link" data-act="go" data-tab="learn">Why this works →</button></div>`;
+  } else {
+    const total = c.steps.length, dn = c.steps.filter(s => s.done).length, pct = total ? Math.round(dn / total * 100) : 0;
+    const nx = nextStep(), late = c.deadline < Date.now();
+    h += `<div class="card hero">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div class="eyebrow">Your one idea</div><button class="link" data-act="edit">Edit</button></div>
+      <h2>${esc(c.title)}</h2>
+      <div class="small muted">Done means: <b style="color:var(--ink)">${esc(c.doneMeans)}</b></div>
+      ${c.why ? `<div class="small muted">Why: ${esc(c.why)}</div>` : ''}
+      <div class="chips"><span class="chip ${late ? 'late' : 'ok'}" id="cd">${countdown(c)}</span><span class="chip">Due ${fmtWhen(c.deadline)}</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="tiny muted">${dn} of ${total} steps · ${pct}%</div>
+      ${nx ? `<div class="next"><div class="eyebrow">Next small step</div><div class="t">${esc(nx.t)}</div>
+          <div class="row"><button class="btn accent" data-act="focus" data-min="25">Focus 25 min</button><button class="btn good" data-act="step" data-id="${nx.id}">Done ${CHECK}</button></div></div>`
+        : total ? `<div class="next"><div class="t">All steps done. Post it, then press Finished.</div></div>`
+        : `<div class="next"><div class="t">Add small steps, each under an hour.</div><button class="btn soft block" data-act="tpl">Add the usual reel steps</button></div>`}
+    </div>
+    <button class="btn urge block" data-act="urge">⚡ I want to switch to a new idea</button>
+    <div class="card"><div class="eyebrow">Small steps</div>
+      <ul class="steps">${c.steps.map(s => `<li class="${s.done ? 'done' : ''}"><button class="check ${s.done ? 'on' : ''}" data-act="step" data-id="${s.id}" aria-label="${s.done ? 'Undo' : 'Mark done'}">${s.done ? CHECK : ''}</button><span class="st">${esc(s.t)}</span><button class="x" data-act="delstep" data-id="${s.id}" aria-label="Delete step">×</button></li>`).join('')}</ul>
+      <form data-form="addstep" class="row" style="margin-top:10px"><input name="t" placeholder="Add a small step…" autocomplete="off" aria-label="New step"><button class="btn" style="flex:none">Add</button></form>
+    </div>
+    <div class="row"><button class="btn good" data-act="finish">Finished it</button><button class="btn ghost" data-act="kill">Kill it</button></div>
+    <p class="tiny muted center">There is no pause button. Posted or killed, nothing in between.</p>`;
+  }
+  h += `<div class="card"><div class="eyebrow">Your if-then rules</div>${rules().map(r => ruleHtml(r)).join('')}<button class="link" data-act="go" data-tab="me">Change rules</button></div>`;
+  const ws = weekStart();
+  h += `<div class="card"><div class="eyebrow">This week</div><div class="stats">
+    <div class="stat"><b>${sumFocus(ws)}</b><span>focus minutes</span></div>
+    <div class="stat"><b>${urgesBeaten(ws)}</b><span>urges beaten</span></div>
+    <div class="stat"><b>${S.done.length}</b><span>ideas finished</span></div></div></div>`;
+  return h;
+}
+
+function vIdeas() {
+  const list = S.ideas.slice().sort((a, b) => b.created - a.created);
+  return `<div class="card"><h2 style="font-size:26px">Idea parking lot</h2>
+    <p class="small muted">New idea? Park it here and go back to work. You look at these on review day (${fmtWhen(nextReview())}), when the excitement has cooled.</p>
+    <form data-form="addidea"><textarea name="t" placeholder="Write the new idea in one line…" aria-label="New idea"></textarea>
+      <div class="field-l">How excited are you right now?</div>${heatPicker('heat', 4)}
+      <button class="btn accent block" style="margin-top:14px">Park it</button></form></div>
+    <button class="btn soft block" data-act="review">Do my weekly review now</button>
+    <div class="card"><div class="eyebrow">${list.length} parked</div>
+    ${list.length ? list.map(i => {
+      const daysLeft = Math.ceil((i.created + S.settings.coolDays * DAY - Date.now()) / DAY);
+      return `<div class="idea"><div class="it">${esc(i.t)}</div>
+        <div class="tiny muted">Parked ${ago(i.created)} · excitement ${i.heat}/5${i.heatNow != null ? ` → now ${i.heatNow}/5` : ''} · ${isReady(i) ? '<span class="ok">cooled, ready</span>' : `cooling, ready in ${daysLeft} day${daysLeft > 1 ? 's' : ''}`}</div>
+        <div class="row" style="margin-top:8px">${!S.current ? `<button class="btn sm soft" data-act="start-idea" data-id="${i.id}">Start this</button>` : ''}<button class="btn sm ghost" style="flex:none" data-act="del-idea" data-id="${i.id}">Delete</button></div></div>`;
+    }).join('') : '<p class="small muted">Nothing parked. Good.</p>'}
+    ${S.current && list.length ? `<p class="tiny muted">You can start one of these after "${esc(S.current.title)}" is finished or killed.</p>` : ''}</div>`;
+}
+
+function vFocus() {
+  const t = S.timer, len = t ? t.len : 25, running = !!(t && t.running);
+  const step = t && t.step ? t.step : (nextStep() || {}).t || '';
+  const ctl = running
+    ? `<button class="btn ghost" data-act="tstop">Stop</button><button class="btn" data-act="tpause">Pause</button>`
+    : `${t && t.left < t.len * 6e4 ? `<button class="btn ghost" data-act="tstop">Stop</button>` : ''}<button class="btn accent" data-act="tstart">${t && t.left < t.len * 6e4 ? 'Resume' : 'Start'}</button>`;
+  const ws = weekStart();
+  const vals = [...Array(7)].map((_, i) => { const a = new Date(ws); a.setDate(a.getDate() + i); const b = new Date(a); b.setDate(b.getDate() + 1); return sumFocus(a.getTime(), b.getTime()); });
+  const mx = Math.max(30, ...vals), today = (new Date().getDay() + 6) % 7;
+  return `<div class="card center"><div class="eyebrow">Focus timer</div>
+    <div class="presets">${[10, 25, 50].map(m => `<button class="pill ${len === m ? 'on' : ''}" data-act="tpreset" data-min="${m}" ${running ? 'disabled' : ''}>${m} min</button>`).join('')}</div>
+    <div class="ring"><svg viewBox="0 0 240 240" width="240" height="240" aria-hidden="true"><circle cx="120" cy="120" r="108" fill="none" stroke="var(--line)" stroke-width="12"/><circle id="arc" cx="120" cy="120" r="108" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" stroke-dasharray="678.58" stroke-dashoffset="0"/></svg><div class="time" id="clock">${len}:00</div></div>
+    <div class="small muted">Working on</div><div class="display" style="font-size:20px;margin:2px 0 16px;overflow-wrap:anywhere">${esc(step) || 'Pick a step on the Now page'}</div>
+    <div class="row">${ctl}</div>
+    <p class="tiny muted" style="margin-top:12px">Keep this page open. The timer keeps counting if you lock the phone; the sound plays only if the page is open.</p></div>
+    <div class="card"><div class="eyebrow">Focus minutes this week</div>
+      <div class="week">${vals.map((v, i) => `<div><b class="tiny">${v || ''}</b><i style="height:${Math.round(v / mx * 62)}px;${i === today ? '' : 'opacity:.5'}"></i><span>${'MTWTFSS'[i]}</span></div>`).join('')}</div>
+      <div class="small muted" style="margin-top:8px">Today: ${vals[today]} min · all time: ${Math.round(sumFocus(0) / 6) / 10} h</div></div>
+    <div class="card small"><b>Can't start?</b> Pick 10 minutes and just begin the next small step. You are allowed to stop after 10.</div>`;
+}
+
+function vLearn() {
+  return `<div class="card"><h2 style="font-size:26px">Why your brain jumps</h2>
+    <p>New things give your brain a small reward signal. The idea you are working on has lost its newness; the next idea still has it. So the next one always <i>feels</i> better, even when it isn't.</p>
+    <p>This is not laziness, and getting lots of ideas is a strength. The skill to build is <b>finishing</b>. Everything on this page comes from the research below.</p></div>
+    <div class="eyebrow" style="margin:20px 4px 2px">What the science says · tap one to open</div>
+    ${SCI.map((s, i) => `<details class="sci"><summary><span class="num">${i + 1}</span><span><b>${s.t}</b><span class="small muted" style="display:block;margin-top:4px">${s.d}</span></span></summary><div class="body"><p class="small" style="margin-top:0">${s.w}</p><div class="src">${s.s}</div></div></details>`).join('')}
+    <p class="tiny muted center" style="margin-top:16px">Studies checked Dec 2026. This page is a tool, not medical advice.</p>`;
+}
+
+function vMe() {
+  const st = S.settings, r = rules(), fin = S.done.length, kil = S.killed.length;
+  const dayOpts = sel => DAYS.map((d, i) => `<option value="${i}" ${i === sel ? 'selected' : ''}>${d}</option>`).join('');
+  return `<div class="card"><div class="eyebrow">All time</div><div class="stats">
+      <div class="stat"><b>${fin}</b><span>finished</span></div>
+      <div class="stat"><b>${kil}</b><span>killed</span></div>
+      <div class="stat"><b>${streak()}</b><span>week streak</span></div>
+      <div class="stat"><b>${urgesBeaten(0)}</b><span>urges beaten</span></div>
+      <div class="stat"><b>${Math.round(sumFocus(0) / 6) / 10}</b><span>focus hours</span></div>
+      <div class="stat"><b>${fin + kil ? Math.round(fin / (fin + kil) * 100) + '%' : '–'}</b><span>finish rate</span></div></div></div>
+
+    <div class="card"><div class="eyebrow">Done wall</div>
+      ${fin ? `<ul class="wall">${S.done.slice().reverse().map(d => `<li><b>${esc(d.title)}</b><span class="tiny muted">Finished ${fmtDate(d.finished)} · took ${(n => n + ' day' + (n > 1 ? 's' : ''))(Math.max(1, Math.round((d.finished - d.created) / DAY)))}${d.note ? ` · “${esc(d.note)}”` : ''}</span></li>`).join('')}</ul>` : '<p class="small muted">Your finished ideas will line up here.</p>'}
+      ${kil ? `<details style="margin-top:8px"><summary class="small muted" style="cursor:pointer">Killed (${kil}): decisions, not failures</summary><ul class="wall">${S.killed.slice().reverse().map(k => `<li><b>${esc(k.title)}</b><span class="tiny muted">${fmtDate(k.killed)} · ${esc(k.reason)}${k.note ? ` · “${esc(k.note)}”` : ''}</span></li>`).join('')}</ul></details>` : ''}</div>
+
+    <div class="card"><div class="eyebrow">My if-then rules</div>
+      <form data-form="rules">${[0, 1, 2, 3].map(i => `<div class="grid2" style="margin-top:10px"><input name="if${i}" value="${esc(r[i] ? r[i].if : '')}" placeholder="If…" aria-label="If ${i + 1}"><input name="then${i}" value="${esc(r[i] ? r[i].then : '')}" placeholder="then…" aria-label="Then ${i + 1}"></div>`).join('')}
+      <div class="row" style="margin-top:12px"><button type="button" class="btn ghost" data-act="rules-reset">Reset</button><button class="btn">Save rules</button></div></form></div>
+
+    <div class="card"><div class="eyebrow">My week</div>
+      <form data-form="settings">
+      <div class="grid2"><label class="field"><span>Review day</span><select name="reviewDay">${dayOpts(st.reviewDay)}</select></label><label class="field"><span>Time</span><input type="time" name="reviewTime" value="${st.reviewTime}"></label></div>
+      <div class="grid2"><label class="field"><span>Usual deadline</span><select name="deadlineDay">${dayOpts(st.deadlineDay)}</select></label><label class="field"><span>Time</span><input type="time" name="deadlineTime" value="${st.deadlineTime}"></label></div>
+      <label class="field"><span>Cool-down for new ideas</span><select name="coolDays">${[1, 2, 3, 4, 5, 6, 7].map(n => `<option value="${n}" ${n === st.coolDays ? 'selected' : ''}>${n} day${n > 1 ? 's' : ''}</option>`).join('')}</select></label>
+      <label class="field"><span>Friend who checks on me (first name)</span><input name="buddy" value="${esc(st.buddy)}" placeholder="First name"></label>
+      <button class="btn block" style="margin-top:14px">Save</button></form>
+      ${S.current ? `<button class="btn good block" style="margin-top:10px" data-act="wa">Send my promise on WhatsApp</button>` : ''}</div>
+
+    <div class="card"><div class="eyebrow">ADHD self-check</div>
+      <p class="small">6 questions from the WHO adult ADHD screen (ASRS v1.1), in plain words. 2 minutes. It is a screen, not a diagnosis.</p>
+      ${S.check ? `<p class="small"><b>Last result (${fmtDate(S.check.at)}): ${S.check.score} of 6 marked.</b> ${S.check.score >= 4 ? 'Worth talking to a psychiatrist.' : 'Below the line for ADHD.'}</p>` : ''}
+      <button class="btn soft block" data-act="check">${S.check ? 'Take it again' : 'Take the self-check'}</button></div>
+
+    <div class="card"><div class="eyebrow">My data</div>
+      <p class="small">Everything stays on this phone, in this browser. Nothing is sent anywhere.</p>
+      <p class="small"><b>Add this page to your Home Screen</b> (Share → Add to Home Screen). Safari can wipe website data after 7 days without a visit; Home Screen apps are kept. Then always open it from that icon.</p>
+      <div class="row" style="margin-top:10px"><button class="btn ghost" data-act="backup">Download backup</button><button class="btn ghost" data-act="restore">Restore</button></div>
+      <button class="link" data-act="wipe" style="margin-top:8px;color:var(--muted)">Delete everything</button></div>`;
+}
+
+// ---------- flows ----------
+function openIdeaForm(pre) {
+  pre = pre || {};
+  modal(`<div class="eyebrow">${pre.edit ? 'Edit' : pre.from ? 'Start a parked idea' : 'New idea'}</div><h3>${pre.edit ? 'Change the details' : 'Set the finish line'}</h3>
+    <form data-form="idea"><input type="hidden" name="from" value="${esc(pre.from || '')}"><input type="hidden" name="review" value="${pre.review ? 1 : ''}"><input type="hidden" name="edit" value="${pre.edit ? 1 : ''}">
+    <label class="field"><span>What is the idea?</span><input name="title" required value="${esc(pre.title || '')}" placeholder="e.g. 1 reel: inside a local bakery"></label>
+    <label class="field"><span>Done means…</span><input name="done" required value="${esc(pre.doneMeans || 'Posted on Instagram')}"></label>
+    <label class="field"><span>Deadline</span><input type="datetime-local" name="deadline" required value="${toLocalInput(pre.deadline || nextDeadline())}"></label>
+    <label class="field"><span>Why does it matter? (optional)</span><input name="why" value="${esc(pre.why || '')}" placeholder="e.g. first reel of the new page"></label>
+    ${pre.edit ? '' : `<label class="opt"><input type="checkbox" name="tpl" checked><span>Add the usual reel steps (you can change them)</span></label>`}
+    <p class="tiny muted">Make it small enough to finish by the deadline. Too big? Cut it to a smaller first version.</p>
+    <div class="row" style="margin-top:6px"><button type="button" class="btn ghost" data-act="close" style="flex:none">Cancel</button><button class="btn accent">${pre.edit ? 'Save' : 'This is my one idea'}</button></div></form>`);
+}
+
+function startIdea(id, review) {
+  if (S.current) return toast('Finish or kill your current idea first.');
+  const i = S.ideas.find(x => x.id === id); if (!i) return;
+  const go = () => openIdeaForm({ title: i.t, from: i.id, review });
+  if (isReady(i)) return go();
+  const age = Math.floor((Date.now() - i.created) / DAY);
+  ask('Still cooling down', `You parked this ${age ? age + ' day' + (age > 1 ? 's' : '') : 'today'} ago. Excitement this fresh often fades in a few days (hot–cold gap). Start it anyway?`, 'Start anyway', go);
+}
+
+function openUrge() {
+  modal(`<div class="eyebrow">Urge to switch · 1 of 2</div><h3>Good. You noticed it.</h3>
+    <p class="small muted">Noticing the urge IS the skill. The urge is a feeling, not proof the new idea is better.</p>
+    <form data-form="urge"><label class="field"><span>What is the new idea? (skip if you're just bored)</span><textarea name="t" placeholder="Write it here so your head can let go…"></textarea></label>
+    <div class="field-l">How excited are you about it?</div>${heatPicker('heat', 4)}
+    <button class="btn accent block" style="margin-top:14px">Next</button></form>`);
+}
+function urgeStep2(parked) {
+  const nx = nextStep();
+  modal(`<div class="eyebrow">Urge to switch · 2 of 2</div><h3>${parked ? 'Parked. ' : ''}Now 10 more minutes.</h3>
+    ${parked ? `<p class="small muted">You'll look at it on ${fmtWhen(nextReview())}.</p>` : ''}
+    ${ruleHtml(rules()[1] || defaultRules()[1], true)}
+    <div class="next" style="margin-top:0"><div class="eyebrow">Your next small step</div><div class="t" style="margin-bottom:0">${esc(nx ? nx.t : 'Add one small step first')}</div></div>
+    <p class="small muted">An urge rises and falls like a wave. Don't fight it, don't follow it. Just do the step.</p>
+    <button class="btn accent block" data-act="urge-win">Start 10 minutes</button>
+    <button class="btn ghost block" style="margin-top:10px" data-act="urge-lose">I still want to switch</button>`);
+}
+
+function openKill() {
+  if (!S.current) return;
+  modal(`<div class="eyebrow">Kill this idea</div><h3>${esc(S.current.title)}</h3>
+    <p class="small muted">Killing is allowed. It is a decision, not a failure. But check why first.</p>
+    <form data-form="kill">${['A better idea came up', 'It is too big', 'It is not good any more', 'Something outside changed'].map((r, i) => `<label class="opt"><input type="radio" name="why" value="${i}"><span>${r}</span></label>`).join('')}
+    <div id="killwarn"></div>
+    <label class="field"><span>Anything to remember? (optional)</span><input name="note"></label>
+    <div class="row" style="margin-top:14px"><button type="button" class="btn ghost" data-act="close">Keep it</button><button class="btn accent">Kill it</button></div></form>`);
+}
+const KILL_REASONS = ['A better idea came up', 'Too big', 'Not good any more', 'Something outside changed'];
+
+function openFinish() {
+  const c = S.current; if (!c) return;
+  const open = c.steps.filter(s => !s.done).length;
+  modal(`<div class="eyebrow">Finish</div><h3>Is it really done?</h3>
+    <p class="muted">Done means: <b style="color:var(--ink)">${esc(c.doneMeans)}</b></p>
+    ${open ? `<p class="small">${open} step${open > 1 ? 's are' : ' is'} not ticked. That's fine if it really is done.</p>` : ''}
+    <form data-form="finish"><label class="field"><span>One thing you learned (optional)</span><input name="note" placeholder="e.g. the hook was too slow"></label>
+    <div class="row" style="margin-top:14px"><button type="button" class="btn ghost" data-act="close">Not yet</button><button class="btn good">Yes, it's done</button></div></form>`);
+}
+
+// weekly review: 1 look back · 2 cool-down check · 3 pick one · 4 tell someone
+function review1() {
+  const c = S.current, ws = weekStart();
+  let body;
+  if (c && c.deadline < Date.now()) {
+    body = `<div class="next"><div class="eyebrow">Your one idea</div><div class="t">${esc(c.title)}</div><div class="small"><b style="color:var(--accent)">Late by ${span(Date.now() - c.deadline)}</b> · ${c.steps.filter(s => s.done).length}/${c.steps.length} steps</div></div>
+      <p class="small">Decide now: one new deadline, or kill it. Don't let it drift.${c.ext ? ` <b>You already moved this deadline ${c.ext} time${c.ext > 1 ? 's' : ''}.</b>` : ''}</p>
+      <button class="btn accent block" data-act="rv-extend">New deadline: ${fmtWhen(nextDeadline())}</button>
+      <div class="row" style="margin-top:10px"><button class="btn good" data-act="finish">It's actually done</button><button class="btn ghost" data-act="kill">Kill it</button></div>`;
+  } else {
+    body = (c ? `<div class="next"><div class="eyebrow">Your one idea</div><div class="t">${esc(c.title)}</div><div class="small muted">Due ${fmtWhen(c.deadline)} · ${c.steps.filter(s => s.done).length}/${c.steps.length} steps</div></div>` : '')
+      + `<button class="btn accent block" style="margin-top:14px" data-act="rv2">Next</button>`;
+  }
+  modal(`<div class="eyebrow">Weekly review · 1 of 4</div><h3>Look back</h3>
+    <div class="stats" style="margin-bottom:6px"><div class="stat"><b>${S.done.filter(d => d.finished >= ws).length}</b><span>finished this week</span></div><div class="stat"><b>${sumFocus(ws)}</b><span>focus minutes</span></div><div class="stat"><b>${urgesBeaten(ws)}</b><span>urges beaten</span></div></div>${body}`);
+}
+function review2() {
+  if (!S.ideas.length) return review3();
+  modal(`<div class="eyebrow">Weekly review · 2 of 4</div><h3>Cool-down check</h3>
+    <p class="small muted">How excited are you about each idea <b>now</b>, calm? The ones that still excite you are the real ones. Delete the rest.</p>
+    <form data-form="rv2">${S.ideas.map(i => `<div class="idea"><div class="it">${esc(i.t)}</div><div class="tiny muted">Parked ${ago(i.created)} at ${i.heat}/5</div>${heatPicker('h_' + i.id, heatOf(i))}<label class="opt"><input type="checkbox" name="d_${i.id}"><span>Delete this idea</span></label></div>`).join('')}
+    <button class="btn accent block" style="margin-top:14px">Save and next</button></form>`);
+}
+function review3() {
+  if (S.current) return review4();
+  const list = S.ideas.slice().sort((a, b) => heatOf(b) - heatOf(a));
+  modal(`<div class="eyebrow">Weekly review · 3 of 4</div><h3>Pick ONE for this week</h3>
+    <p class="small muted">The one that still excites you AND you can finish by ${fmtWhen(nextDeadline())}.</p>
+    ${list.map(i => `<div class="idea" style="display:flex;gap:10px;align-items:center"><div style="flex:1"><div class="it">${esc(i.t)}</div><div class="tiny muted">now ${heatOf(i)}/5${isReady(i) ? '' : ' · still cooling'}</div></div><button class="btn sm accent" data-act="start-idea" data-review="1" data-id="${i.id}">Pick</button></div>`).join('') || '<p class="small muted">No parked ideas.</p>'}
+    <button class="btn ghost block" style="margin-top:12px" data-act="new" data-review="1">Something new</button>
+    <button class="link" data-act="rv4" style="margin-top:6px">Skip, no idea this week</button>`);
+}
+function promiseText() {
+  const c = S.current; if (!c) return '';
+  const b = S.settings.buddy;
+  const dm = c.doneMeans ? c.doneMeans.charAt(0).toLowerCase() + c.doneMeans.slice(1) : 'done';
+  return `${b ? `Hi ${b}, this` : 'This'} week I'm finishing one idea: ${c.title} (${dm}) by ${fmtWhen(c.deadline)}. Please ask me about it then.`;
+}
+function review4() {
+  const c = S.current;
+  modal(`<div class="eyebrow">Weekly review · 4 of 4</div><h3>Tell one person</h3>
+    <p class="small muted">Sharing your progress with someone makes you more likely to reach the goal.</p>
+    <label class="field"><span>Friend's first name</span><input id="buddy" value="${esc(S.settings.buddy)}" placeholder="First name"></label>
+    ${c ? `<div class="rule big" id="promise">${esc(promiseText())}</div><button class="btn good block" data-act="wa">Send on WhatsApp</button>` : ''}
+    <button class="btn accent block" style="margin-top:10px" data-act="rv-done">Finish review</button>`);
+}
+
+function openCheck() {
+  modal(`<div class="eyebrow">ADHD self-check · past 6 months</div><h3>6 quick questions</h3>
+    <p class="small muted">Answer for the last 6 months. Go with your first answer.</p>
+    <form data-form="check">${ASRS.map((q, i) => `<div class="q"><div class="qt">${i + 1}. ${q}</div><div class="opts">${OPTS.map((o, j) => `<label class="pr"><input type="radio" name="q${i}" value="${j}"><span>${o}</span></label>`).join('')}</div></div>`).join('')}
+    <button class="btn accent block" style="margin-top:16px">See my result</button></form>`);
+}
+
+function celebrate() {
+  const n = S.done.length, s = streak();
+  modal(`<div class="celebrate"><div class="burst">${CHECK_BIG}</div><h3>Finished #${n}</h3>
+    <p class="muted">Finishing is the skill you are building, and you just did it.${s > 1 ? ` ${s} weeks in a row.` : ''}</p></div>
+    ${S.ideas.length ? `<button class="btn accent block" data-act="go" data-tab="ideas">See parked ideas</button>` : `<button class="btn accent block" data-act="close">Close</button>`}`);
+}
+
+// ---------- timer ----------
+let iv = null, AC = null;
+function setTimer(min, step) { S.timer = { len: min, left: min * 6e4, endAt: null, running: false, step: step || '' }; save(); }
+function initAudio() { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.resume) AC.resume(); } catch (e) {} }
+function beep() {
+  if (!AC) return;
+  [0, .35, .7].forEach(d => {
+    const o = AC.createOscillator(), g = AC.createGain(), t = AC.currentTime + d;
+    o.frequency.value = 880; o.connect(g); g.connect(AC.destination);
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.3, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + .3);
+    o.start(t); o.stop(t + .32);
+  });
+}
+function startTimer() {
+  if (!S.timer) setTimer(25, (nextStep() || {}).t);
+  const t = S.timer; if (t.running) return;
+  t.endAt = Date.now() + t.left; t.running = true; save(); initAudio(); loop(); render();
+}
+function loop() { clearInterval(iv); iv = setInterval(tick, 250); tick(); }
+function tick() {
+  const t = S.timer, len = t ? t.len : 25;
+  const rem = t ? (t.running ? t.endAt - Date.now() : t.left) : len * 6e4;
+  if (t && t.running && rem <= 0) return completeTimer(true);
+  const s = Math.max(0, Math.ceil(rem / 1000)), txt = `${Math.floor(s / 60)}:${p2(s % 60)}`;
+  const c = $('#clock'); if (c) c.textContent = txt;
+  const a = $('#arc'); if (a) a.style.strokeDashoffset = 678.58 * (1 - rem / (len * 6e4));
+  document.title = t && t.running ? `${txt} · One Idea` : 'One Idea';
+  if (!(t && t.running)) { clearInterval(iv); iv = null; }
+}
+function completeTimer(live) {
+  const t = S.timer;
+  S.focus.push({ at: Date.now(), min: t.len, step: t.step });
+  S.timer = { len: t.len, left: t.len * 6e4, endAt: null, running: false, step: t.step };
+  save(); clearInterval(iv); iv = null; document.title = 'One Idea';
+  if (live) { beep(); if (navigator.vibrate) navigator.vibrate([200, 100, 200]); }
+  const st = S.current && S.current.steps.find(x => !x.done && x.t === t.step);
+  render();
+  modal(`<h3>${t.len} minutes done.</h3><p class="muted">${st ? `Did you finish “${esc(st.t)}”?` : 'Nice work. Take a short break.'}</p>
+    <div class="row" style="margin-top:14px">${st ? `<button class="btn ghost" data-act="close">Not yet</button><button class="btn good" data-act="tstepdone" data-id="${st.id}">Yes, step done</button>` : `<button class="btn accent" data-act="close">OK</button>`}</div>`);
+}
+
+// ---------- actions ----------
+const ACT = {
+  go(b) { closeModal(); S.tab = b.dataset.tab; save(); render(); window.scrollTo(0, 0); },
+  close() { pending = null; closeModal(); },
+  yes() { const f = pending; pending = null; closeModal(); if (f) f(); },
+  heat(b) { const w = b.closest('.heat'); w.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); w.querySelector('input').value = b.dataset.v; },
+  new(b) { if (S.current) return toast('Finish or kill your current idea first.'); openIdeaForm({ review: !!b.dataset.review }); },
+  edit() { const c = S.current; openIdeaForm({ edit: 1, title: c.title, doneMeans: c.doneMeans, deadline: c.deadline, why: c.why }); },
+  step(b) {
+    const s = S.current.steps.find(x => x.id === b.dataset.id); if (!s) return;
+    s.done = !s.done; s.doneAt = s.done ? Date.now() : null; save(); render();
+    if (s.done) { const open = S.current.steps.filter(x => !x.done).length; toast(open ? `Nice. ${open} to go.` : 'All steps done! Post it, then press Finished.'); }
+  },
+  delstep(b) { S.current.steps = S.current.steps.filter(x => x.id !== b.dataset.id); save(); render(); },
+  tpl() { REEL.forEach(t => S.current.steps.push({ id: uid(), t, done: false })); save(); render(); },
+  focus(b) { setTimer(+b.dataset.min, (nextStep() || {}).t); S.tab = 'focus'; startTimer(); window.scrollTo(0, 0); },
+  urge() { openUrge(); },
+  'urge-win'() { S.urges.push({ at: Date.now(), beaten: true }); setTimer(10, (nextStep() || {}).t); S.tab = 'focus'; closeModal(); startTimer(); window.scrollTo(0, 0); toast('Urge beaten. 10 minutes. Go.'); },
+  'urge-lose'() {
+    modal(`<h3>Okay. Then decide on review day.</h3><p class="muted">Your rule: if you want to quit, you wait till ${fmtWhen(nextReview())} and decide calm. Quitting right now is usually the new-idea excitement talking.</p>
+      <button class="btn accent block" data-act="urge-win">Fine, 10 minutes</button>
+      <button class="btn ghost block" style="margin-top:10px" data-act="urge-kill">Kill my current idea anyway</button>`);
+  },
+  'urge-kill'() { S.urges.push({ at: Date.now(), beaten: false }); save(); openKill(); },
+  finish() { openFinish(); },
+  kill() { openKill(); },
+  review() { review1(); },
+  rv2() { review2(); },
+  rv4() { review4(); },
+  'rv-extend'() { const c = S.current; c.deadline = nextDeadline(); c.ext = (c.ext || 0) + 1; save(); render(); review2(); },
+  'rv-done'() { const b = $('#buddy'); if (b) S.settings.buddy = b.value.trim(); S.lastReview = Date.now(); save(); closeModal(); render(); toast('Review done. One idea. Go.'); },
+  wa() {
+    const b = $('#buddy'); if (b) { S.settings.buddy = b.value.trim(); save(); }
+    window.open('https://wa.me/?text=' + encodeURIComponent(promiseText()), '_blank');
+  },
+  'start-idea'(b) { startIdea(b.dataset.id, !!b.dataset.review); },
+  'del-idea'(b) { const i = S.ideas.find(x => x.id === b.dataset.id); ask('Delete this idea?', esc(i.t), 'Delete', () => { S.ideas = S.ideas.filter(x => x !== i); save(); render(); }); },
+  tstart() { startTimer(); },
+  tpause() { const t = S.timer; if (!t || !t.running) return; t.left = Math.max(0, t.endAt - Date.now()); t.running = false; save(); render(); },
+  tstop() {
+    const t = S.timer; if (!t) return;
+    const used = t.len * 6e4 - (t.running ? t.endAt - Date.now() : t.left), min = Math.floor(used / 6e4);
+    if (min >= 1) S.focus.push({ at: Date.now(), min, step: t.step });
+    setTimer(t.len, t.step); render(); if (min >= 1) toast(`${min} min saved.`);
+  },
+  tpreset(b) { setTimer(+b.dataset.min, (nextStep() || {}).t); render(); },
+  tstepdone(b) { const s = S.current && S.current.steps.find(x => x.id === b.dataset.id); if (s) { s.done = true; s.doneAt = Date.now(); } save(); closeModal(); render(); toast('Step done.'); },
+  check() { openCheck(); },
+  'rules-reset'() { S.rules = null; save(); render(); toast('Rules reset.'); },
+  backup() {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }));
+    a.download = `one-idea-backup-${toLocalInput(Date.now()).slice(0, 10)}.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+  },
+  restore() { $('#restore').click(); },
+  wipe() { ask('Delete everything?', 'All ideas, stats and settings on this phone are deleted. This cannot be undone. Download a backup first if you want one.', 'Delete all', () => { localStorage.removeItem(KEY); S = clone(DEF); render(); toast('Deleted.'); }); }
+};
+
+const FORM = {
+  addstep(f) { const t = val(f, 't'); if (!t) return; S.current.steps.push({ id: uid(), t, done: false }); save(); render(); const i = $('form[data-form=addstep] input'); if (i) i.focus(); },
+  addidea(f) {
+    const t = val(f, 't'); if (!t) return toast('Write the idea first.');
+    S.ideas.push({ id: uid(), t, heat: +val(f, 'heat') || 3, created: Date.now() }); save(); render();
+    toast(`Parked. Look at it on ${fmtDate(nextReview())}. Back to work.`);
+  },
+  idea(f) {
+    const dl = new Date(val(f, 'deadline')).getTime();
+    if (!dl || isNaN(dl)) return toast('Pick a deadline.');
+    const fields = { title: val(f, 'title'), doneMeans: val(f, 'done'), deadline: dl, why: val(f, 'why') };
+    if (val(f, 'edit')) { Object.assign(S.current, fields); save(); closeModal(); render(); return toast('Saved.'); }
+    if (S.current) return toast('Finish or kill your current idea first.');
+    const tpl = f.elements.tpl && f.elements.tpl.checked;
+    S.current = Object.assign({ id: uid(), created: Date.now(), ext: 0, steps: tpl ? REEL.map(t => ({ id: uid(), t, done: false })) : [] }, fields);
+    const from = val(f, 'from'); if (from) S.ideas = S.ideas.filter(i => i.id !== from);
+    S.tab = 'now'; save(); render();
+    if (val(f, 'review')) review4(); else { closeModal(); toast('Locked in. One idea.'); }
+  },
+  urge(f) {
+    const t = val(f, 't');
+    if (t) { S.ideas.push({ id: uid(), t, heat: +val(f, 'heat') || 3, created: Date.now() }); save(); }
+    urgeStep2(!!t);
+  },
+  kill(f) {
+    const w = f.querySelector('input[name=why]:checked'); if (!w) return toast('Pick a reason.');
+    const c = S.current;
+    S.killed.push({ id: c.id, title: c.title, created: c.created, killed: Date.now(), reason: KILL_REASONS[+w.value], note: val(f, 'note') });
+    S.current = null; save(); closeModal(); render();
+    toast('Killed. Clean slate. Pick the next one calm.');
+  },
+  finish(f) {
+    const c = S.current;
+    S.done.push({ id: c.id, title: c.title, doneMeans: c.doneMeans, created: c.created, finished: Date.now(), steps: c.steps.length, note: val(f, 'note') });
+    S.current = null; S.timer = null; save(); render(); celebrate();
+  },
+  rv2(f) {
+    S.ideas = S.ideas.filter(i => !f.elements['d_' + i.id].checked).map(i => Object.assign(i, { heatNow: +f.elements['h_' + i.id].value }));
+    save(); render(); review3();
+  },
+  rules(f) {
+    const r = [0, 1, 2, 3].map(i => ({ if: val(f, 'if' + i), then: val(f, 'then' + i) })).filter(x => x.if && x.then);
+    S.rules = r.length ? r : null; save(); render(); toast('Rules saved.');
+  },
+  settings(f) {
+    Object.assign(S.settings, { reviewDay: +val(f, 'reviewDay'), reviewTime: val(f, 'reviewTime') || '20:00', deadlineDay: +val(f, 'deadlineDay'), deadlineTime: val(f, 'deadlineTime') || '19:00', coolDays: +val(f, 'coolDays') || 3, buddy: val(f, 'buddy') });
+    save(); render(); toast('Saved.');
+  },
+  check(f) {
+    const a = ASRS.map((_, i) => { const x = f.querySelector(`input[name=q${i}]:checked`); return x ? +x.value : null; });
+    if (a.includes(null)) return toast('Answer all 6 questions.');
+    const score = a.filter((v, i) => (i < 3 ? v >= 2 : v >= 3)).length; // ASRS Part A: Q1-3 from "Sometimes", Q4-6 from "Often"
+    S.check = { at: Date.now(), score }; save(); render();
+    modal(`<div class="eyebrow">Your result</div><h3>${score} of 6 marked</h3>
+      ${score >= 4
+        ? `<p>Your answers look like adult ADHD symptoms (4 or more is the screen's line). <b>Worth seeing a psychiatrist</b> for a real check. ADHD is common and very treatable.</p>`
+        : `<p>Below the screen's line of 4. Your idea-jumping is most likely a habit, and habits change with the tools on this page.</p>`}
+      <p class="small muted">This is a screen, not a diagnosis. Only a doctor can diagnose ADHD.</p>
+      <button class="btn accent block" data-act="close">OK</button>`);
+  }
+};
+
+document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (!b || b.disabled) return; const fn = ACT[b.dataset.act]; if (fn) { e.preventDefault(); fn(b, e); } });
+document.addEventListener('submit', e => { const f = e.target.closest('form[data-form]'); if (!f) return; e.preventDefault(); const fn = FORM[f.dataset.form]; if (fn) fn(f); });
+document.addEventListener('change', e => {
+  if (e.target.name === 'why') {
+    const w = $('#killwarn'), v = e.target.value;
+    w.innerHTML = v === '0'
+      ? `<div class="warn"><p>That is the new-idea excitement talking (hot–cold gap). The next idea always feels better than one in its boring middle. Park the new idea and finish this one?</p><button type="button" class="btn sm soft" data-act="close">OK, I'll finish it</button></div>`
+      : v === '1' ? `<div class="warn"><p>Try making it smaller instead of killing it. What version could you post by the deadline?</p><button type="button" class="btn sm soft" data-act="edit">Make it smaller</button></div>` : '';
+  }
+  if (e.target.id === 'restore' && e.target.files[0]) {
+    const r = new FileReader();
+    r.onload = () => {
+      try { const s = JSON.parse(r.result); if (!s || s.v !== 1) throw 0; ask('Restore this backup?', 'It replaces everything on this phone now.', 'Restore', () => { S = Object.assign(clone(DEF), s); save(); render(); toast('Restored.'); }); }
+      catch (err) { toast('That file is not a One Idea backup.'); }
+      e.target.value = '';
+    };
+    r.readAsText(e.target.files[0]);
+  }
+});
+document.addEventListener('input', e => { if (e.target.id === 'buddy' && $('#promise')) { S.settings.buddy = e.target.value.trim(); $('#promise').textContent = promiseText(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && S.timer && S.timer.running) loop(); });
+setInterval(() => { if (S.tab === 'now' && S.current) { const el = $('#cd'); if (el) el.textContent = countdown(S.current); } }, 30000);
+
+// ---------- start ----------
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+if (S.timer && S.timer.running) { if (S.timer.endAt <= Date.now()) completeTimer(false); else loop(); }
+render();
+</script>
+</body>
+</html>
