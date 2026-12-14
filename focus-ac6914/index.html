@@ -400,7 +400,8 @@ function vIdeas() {
       const daysLeft = Math.ceil((i.created + S.settings.coolDays * DAY - Date.now()) / DAY);
       return `<div class="idea"><div class="it">${esc(i.t)}</div>
         <div class="tiny muted">Parked ${ago(i.created)} · excitement ${i.heat}/5${i.heatNow != null ? ` → now ${i.heatNow}/5` : ''} · ${isReady(i) ? '<span class="ok">cooled, ready</span>' : `cooling, ready in ${daysLeft} day${daysLeft > 1 ? 's' : ''}`}</div>
-        <div class="row" style="margin-top:8px">${!S.current ? `<button class="btn sm soft" data-act="start-idea" data-id="${i.id}">Start this</button>` : ''}<button class="btn sm ghost" style="flex:none" data-act="del-idea" data-id="${i.id}">Delete</button></div></div>`;
+        ${i.note ? `<div class="small muted" style="white-space:pre-wrap;margin-top:4px;overflow-wrap:anywhere">${esc(i.note)}</div>` : ''}
+        <div class="row" style="margin-top:8px">${!S.current ? `<button class="btn sm soft" data-act="start-idea" data-id="${i.id}">Start this</button>` : ''}<button class="btn sm ghost" style="flex:none" data-act="edit-idea" data-id="${i.id}">Edit</button><button class="btn sm ghost" style="flex:none" data-act="del-idea" data-id="${i.id}">Delete</button></div></div>`;
     }).join('') : '<p class="small muted">Nothing parked. Good.</p>'}
     ${S.current && list.length ? `<p class="tiny muted">You can start one of these after "${esc(S.current.title)}" is finished or killed.</p>` : ''}</div>`;
 }
@@ -675,6 +676,15 @@ const ACT = {
     window.open('https://wa.me/?text=' + encodeURIComponent(promiseText()), '_blank');
   },
   'start-idea'(b) { startIdea(b.dataset.id, !!b.dataset.review); },
+  'edit-idea'(b) {
+    const i = S.ideas.find(x => x.id === b.dataset.id); if (!i) return;
+    modal(`<div class="eyebrow">Edit idea</div><h3>Change it</h3>
+      <form data-form="editidea"><input type="hidden" name="id" value="${esc(i.id)}">
+      <label class="field"><span>The idea</span><textarea name="t" required>${esc(i.t)}</textarea></label>
+      <label class="field"><span>Notes (optional)</span><textarea name="note" placeholder="Details, hooks, links, who to film…">${esc(i.note || '')}</textarea></label>
+      <div class="field-l">How excited are you about it?</div>${heatPicker('heat', heatOf(i))}
+      <div class="row" style="margin-top:16px"><button type="button" class="btn ghost" data-act="close">Cancel</button><button class="btn accent">Save</button></div></form>`);
+  },
   'del-idea'(b) { const i = S.ideas.find(x => x.id === b.dataset.id); ask('Delete this idea?', esc(i.t), 'Delete', () => { S.ideas = S.ideas.filter(x => x !== i); save(); render(); }); },
   tstart() { startTimer(); },
   tpause() { const t = S.timer; if (!t || !t.running) return; t.left = Math.max(0, t.endAt - Date.now()); t.running = false; save(); render(); },
@@ -716,6 +726,13 @@ const FORM = {
     const from = val(f, 'from'); if (from) S.ideas = S.ideas.filter(i => i.id !== from);
     S.tab = 'now'; save(); render();
     if (val(f, 'review')) review4(); else { closeModal(); toast('Locked in. One idea.'); }
+  },
+  editidea(f) {
+    const i = S.ideas.find(x => x.id === val(f, 'id')); if (!i) return closeModal();
+    const t = val(f, 't'); if (!t) return toast('The idea cannot be empty.');
+    i.t = t; i.note = val(f, 'note');
+    const h = +val(f, 'heat') || 3; if (i.heatNow != null) i.heatNow = h; else i.heat = h;
+    save(); closeModal(); render(); toast('Saved.');
   },
   urge(f) {
     const t = val(f, 't');
