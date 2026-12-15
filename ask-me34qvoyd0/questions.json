@@ -1695,6 +1695,18 @@
         "Yes, stop all 12",
         "Don't stop anything"
       ]
+    },
+    {
+      "id": "qsndo8q",
+      "kind": "choice",
+      "question": "Email outreach to agencies: keep it or stop it?",
+      "context": "13 jobs, run every 10 min. 70 emails sent since Nov, 2 interested, 0 clients.",
+      "from": "cleanup",
+      "time": "2026-12-15T20:45:19+05:30",
+      "options": [
+        "Keep email running",
+        "Stop email too"
+      ]
     }
   ]
 }
