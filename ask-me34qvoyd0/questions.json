@@ -1682,6 +1682,19 @@
       "from": "Piyush ad",
       "time": "2026-12-15T20:44:11+05:30",
       "options": []
+    },
+    {
+      "id": "qyu3q2w",
+      "kind": "ok",
+      "question": "Stop the things you don't use?",
+      "context": "Nothing is deleted. Write numbers in the box to keep some.",
+      "from": "cleanup",
+      "time": "2026-12-15T20:45:15+05:30",
+      "body": "I will STOP these (code moved to an archive folder, nothing deleted):\n\n1. Daily reel ideas on WhatsApp (8 am, 2 ideas)\n2. Reel Radar daily page + its WhatsApp line\n3. Watch list daily page\n4. Campus Talk feed + its WhatsApp line\n5. Task Box hourly check (ran 593 times, only ever got 1 test task)\n6. IG DM hand list + DM daily (already paused)\n7. LinkedIn auto connect + auto post (already paused)\n8. Spec reels / website job (already paused)\n9. Old AE jobs Discord bot + nightly digest (from September)\n10. Token optimizer dashboard (plugin was removed 14 Dec)\n11. All paused lead-finding jobs (UK, Australia, Dubai, hiring editors, IG check)\n12. Old reminders that are done (25 Nov \"3 reels for Sir\", Nov reels, X appeal, spec reels)\n\nI will KEEP these:\n- Mac watchdog (restarts things after the Mac is off) + alarm\n- Hermes WhatsApp bridge\n- This ask page\n- IG autopost + YouTube Shorts autopost (Pavan / Coach Wisba)\n- Coach Visba post reminders (Paras)\n- Lunch Craft menu (8:30 am weekdays)\n- 5:45 pm Prashant status reminder\n- Gemini Jio reminder (July 2027)\n- The new Piyush reference finder (being built today)\n\nIf you want to keep anything from the stop list, write its number in the box.",
+      "options": [
+        "Yes, stop all 12",
+        "Don't stop anything"
+      ]
     }
   ]
 }
