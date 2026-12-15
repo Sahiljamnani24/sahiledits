@@ -1707,6 +1707,18 @@
         "Keep email running",
         "Stop email too"
       ]
+    },
+    {
+      "id": "qbbcc83",
+      "kind": "choice",
+      "question": "Radar, Watch list, Campus pages on sahiledits.com: after I stop them?",
+      "context": "Taking down changes the public website.",
+      "from": "cleanup",
+      "time": "2026-12-15T20:45:23+05:30",
+      "options": [
+        "Leave pages up, just stop updates",
+        "Take the pages down"
+      ]
     }
   ]
 }
