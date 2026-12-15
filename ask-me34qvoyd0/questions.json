@@ -1732,6 +1732,19 @@
         "Send the link to Piyush daily",
         "Not for Piyush yet, I check first"
       ]
+    },
+    {
+      "id": "qmz7mqq",
+      "kind": "choice",
+      "question": "Piyush Instagram reel refs: 9 picks ready (sahiledits.com/piyushrefs-677f88). New picks every morning. Who gets them?",
+      "context": "Instagram only now. Small pages where one reel got 10-120x their normal views.",
+      "from": "Piyush refs",
+      "time": "2026-12-15T21:34:41+05:30",
+      "options": [
+        "I forward to Piyush myself",
+        "Send the link to Piyush daily",
+        "Not for Piyush yet, I check first"
+      ]
     }
   ]
 }
