@@ -1673,6 +1673,15 @@
         "OK, render the final",
         "I have notes (I'll send them)"
       ]
+    },
+    {
+      "id": "qk69kr7",
+      "kind": "text",
+      "question": "Piyush ad: which reel do we push, how much money a day, for how many days, and who should see it (Ahmedabad only? age?). Is it an Instagram boost or Meta Ads Manager? Is it for calls or WhatsApp messages?",
+      "context": "No ad plan in my notes. I will get the file, ad text and settings ready; you press pay and publish.",
+      "from": "Piyush ad",
+      "time": "2026-12-15T20:44:11+05:30",
+      "options": []
     }
   ]
 }
