@@ -1732,6 +1732,18 @@
         "Send the link to Piyush daily",
         "Not for Piyush yet, I check first"
       ]
+    },
+    {
+      "id": "qxiv1jt",
+      "kind": "choice",
+      "question": "Swakaash Home 'Outside vs inside' reel: you didn't like it. What now?",
+      "context": "New shots = 15 Dec evening footage + wide outside shots, same reference reel 04",
+      "from": "Swakaash reels",
+      "time": "2026-12-16T22:49:00+05:30",
+      "options": [
+        "Make it again from zero (new shots)",
+        "Drop it, keep the other reels"
+      ]
     }
   ]
 }
