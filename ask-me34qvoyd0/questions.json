@@ -1663,18 +1663,6 @@
       }
     },
     {
-      "id": "qca4ug9",
-      "kind": "choice",
-      "question": "Slowcation 2.0 Goa aftermovie v1 (75 s) is ready in Studio (Chrome window, localhost:3175). Song: Balmorhea - Remembrance (new). OK to make the final + NO MUSIC copy?",
-      "context": "Cut list: /Volumes/Expansion/paras/2026-12 Slowcation aftermovies/2 edit/claude/v20/CUT_v1.txt",
-      "from": "Slowcation aftermovie 2",
-      "time": "2026-12-14T21:58:29+05:30",
-      "options": [
-        "OK, render the final",
-        "I have notes (I'll send them)"
-      ]
-    },
-    {
       "id": "qk69kr7",
       "kind": "text",
       "question": "Piyush ad: which reel do we push, how much money a day, for how many days, and who should see it (Ahmedabad only? age?). Is it an Instagram boost or Meta Ads Manager? Is it for calls or WhatsApp messages?",
