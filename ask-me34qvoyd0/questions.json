@@ -1756,6 +1756,18 @@
         "Make a new one, new idea (not the same reference)",
         "Drop it"
       ]
+    },
+    {
+      "id": "qbr19ew",
+      "kind": "choice",
+      "question": "Cave: put the NEW richer grade on the 2 finals already on your Drive (ASMR + Never leave)? I would re-render and replace them.",
+      "context": "No phone + Nobody tells now have the new grade (Studio :3112, :3114)",
+      "from": "swk-cave",
+      "time": "2026-12-16T23:57:47+05:30",
+      "options": [
+        "Yes, re-grade + replace both",
+        "No, leave them"
+      ]
     }
   ]
 }
