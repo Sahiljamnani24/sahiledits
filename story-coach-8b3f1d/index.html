@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Story Coach</title>
+<meta name="claude:search" content="A daily storytelling practice tool for short videos. You get a topic, write a 30-60 second reel script in six steps (hook, setting, the but, how it works, twist, last line), and an AI coach scores it, quotes the line where viewers would scroll away and rewrites it. Past scripts, scores and a practice streak are kept. Like a writing coach or script doctor for reels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--band:#0b1f4b;--bg:light-dark(#eef1f7,#070f26);--panel:light-dark(#fff,#0f1b3d);--ink:light-dark(#0d1530,#eef1fb);--dim:light-dark(#5a6482,#9aa6c8);--line:light-dark(#d9deea,#22305a);--acc:#e0115f;--ok:light-dark(#0f8a4f,#3fd28b);--warn:light-dark(#b45309,#f6b04a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+header{background:var(--band);color:#fff;padding:22px 16px 26px}
+header .in,main{max-width:760px;margin:0 auto}
+header h1{font-size:40px;font-weight:800}
+header p{margin:6px 0 0;color:#c9d3ee;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.stat{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 14px}
+.stat b{display:block;font:800 24px "Red Hat Display",sans-serif}.stat span{font-size:13px;color:#c9d3ee}
+main{padding:16px 16px 60px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+.topic{font:700 24px/1.2 "Red Hat Display",sans-serif;margin:6px 0 12px}
+.label{font-size:13px;color:var(--dim);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:700 15px "Red Hat Text",sans-serif;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);padding:10px 16px;min-height:44px;cursor:pointer}
+a.btnl{display:inline-flex;align-items:center;font:700 15px "Red Hat Text",sans-serif;border-radius:12px;border:2px solid var(--acc);color:var(--acc);padding:10px 16px;min-height:44px;text-decoration:none}
+button.main{background:var(--acc);border-color:var(--acc);color:#fff;font-size:17px;padding:14px 22px;width:100%}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input,textarea{width:100%;font:16px/1.5 "Red Hat Text",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+textarea{resize:vertical;min-height:64px}
+.step{margin-top:16px}
+.step h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.step h3 i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--band);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+:root:not([data-theme=light]) .step h3 i{background:light-dark(var(--band),#2c3f78)}
+.hint{font-size:14px;color:var(--dim);margin:4px 0 6px}
+.mic{min-height:36px;padding:4px 12px;font-size:13px;margin-left:auto}
+.mic.on{border-color:var(--acc);color:var(--acc)}
+.live{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--dim);margin:16px 0 10px}
+.live b{color:var(--ink)}
+.flag{color:var(--warn);font-weight:700}
+.score{display:flex;align-items:center;gap:18px}
+.score .big{font:800 64px/1 "Red Hat Display",sans-serif;color:var(--acc)}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 30px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bar .t{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--acc)}
+.bar small{grid-column:2/4;color:var(--dim);margin-top:-6px}
+.quote{border-left:4px solid var(--acc);padding:8px 12px;margin:8px 0;background:var(--bg);border-radius:0 10px 10px 0}
+.quote.good{border-color:var(--ok)}
+.muted{color:var(--dim);font-size:14px}
+details{margin-top:16px}
+summary{cursor:pointer;font-weight:700}
+.shape{display:grid;gap:6px;margin-top:10px}
+.shape div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;font-size:15px}
+.shape b{color:var(--acc)}
+.hist{border-top:1px solid var(--line);padding:12px 0}
+.hist:first-child{border:0}
+.hist .row{justify-content:space-between}
+.pill{background:var(--acc);color:#fff;border-radius:20px;padding:2px 10px;font-weight:800;font-size:14px}
+.prompter{position:fixed;inset:0;background:#05091a;color:#fff;z-index:9;display:none;flex-direction:column;padding:20px}
+.prompter.on{display:flex}
+.prompter .txt{flex:1;overflow:auto;font:600 clamp(24px,5vw,38px)/1.35 "Red Hat Display",sans-serif;max-width:900px;margin:0 auto}
+.prompter .txt p{margin:0 0 .7em}
+.prompter .bar2{display:flex;gap:10px;align-items:center;justify-content:center;padding-top:12px}
+.prompter .clock{font:800 34px "Red Hat Display",sans-serif;min-width:90px;text-align:center}
+.prompter button{color:#fff;border-color:#2c3f78}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="in">
+ <h1>Story Coach</h1>
+ <p>One short reel script a day. Write it in 6 steps, get honest feedback, fix the boring line. That's how storytelling gets better.</p>
+ <div class="stats" id="stats"><div class="stat"><b>0</b><span>day streak</span></div><div class="stat"><b>0</b><span>scripts</span></div><div class="stat"><b>-</b><span>avg score, last 5</span></div></div>
+</div></header>
+<main>
+ <section class="panel">
+  <div class="label">Today's topic</div>
+  <div class="topic" id="topic"></div>
+  <div class="row"><button id="newTopic">Another topic</button><button id="ownBtn">My own topic</button><button id="dayBtn">A story from my day</button></div>
+  <div id="ownBox" hidden style="margin-top:10px"><input id="ownIn" placeholder="Type your topic, e.g. how my local bakery makes money"></div>
+  <details><summary>How a good reel story works (30-second read)</summary>
+   <div class="shape">
+    <div><b>1</b><span><b>Hook:</b> the surprising fact or question. Make them need the answer.</span></div>
+    <div><b>2</b><span><b>Where we are:</b> one line. Who, what place.</span></div>
+    <div><b>3</b><span><b>The "but":</b> the problem or mystery. Without it, it's just information.</span></div>
+    <div><b>4</b><span><b>How it works:</b> 2-3 quick steps, each makes you want the next.</span></div>
+    <div><b>5</b><span><b>Twist:</b> the thing nobody expected.</span></div>
+    <div><b>6</b><span><b>Last line:</b> what it means, or how it feels. Don't just stop.</span></div>
+   </div>
+   <p class="muted" style="margin-top:12px"><b>3 rules.</b> Join lines with "but" or "so", never "and then". Ask early, answer late. Specific beats general: "₹2 lakh rent" beats "high rent".</p>
+  </details>
+ </section>
+
+ <section class="panel" id="writer">
+  <h2 style="font-size:24px">Write it</h2>
+  <div id="steps"></div>
+  <div class="live" id="live"></div>
+  <button class="main" id="coach">Coach me</button>
+  <div class="row" style="margin-top:10px"><button id="aloud">Read it aloud</button><button id="clear">Start over</button></div>
+  <p class="muted" id="coachNote" style="margin:10px 0 0"></p>
+ </section>
+
+ <section class="panel" id="result" hidden></section>
+
+ <section class="panel">
+  <h2 style="font-size:22px">My scripts</h2>
+  <div id="history"><p class="muted">Your coached scripts will show here.</p></div>
+ </section>
+</main>
+
+<div class="prompter" id="prompter">
+ <div class="txt" id="pTxt"></div>
+ <div class="bar2"><button id="pGo">Start</button><div class="clock" id="pClock">0:00</div><button id="pClose">Close</button></div>
+ <p class="muted" style="text-align:center;color:#9aa6c8;margin:8px 0 0">Say it to your phone camera in one take. Aim for 30-60 seconds.</p>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STEPS=[
+ {k:'hook',n:'Hook',h:'The surprising fact or question. First 3 seconds.',ph:'e.g. Your water purifier throws away more water than you drink.'},
+ {k:'where',n:'Where we are',h:'One line: who, what, where.',ph:'e.g. This is the RO purifier in my kitchen in Goa.'},
+ {k:'but',n:'The "but"',h:'The problem or mystery. Start it with "But".',ph:'e.g. But nobody tells you where that waste water goes.'},
+ {k:'how',n:'How it works',h:'2-3 quick steps. Join them with "so" or "but".',ph:'e.g. So I opened it up. Water goes through 3 filters, then...'},
+ {k:'twist',n:'Twist',h:'The thing nobody expected.',ph:'e.g. The waste water is actually cleaner than what comes from...'},
+ {k:'end',n:'Last line',h:'What it means, or how it feels. Not "follow for more".',ph:'e.g. So next time it beeps, maybe water your plants with it.'}];
+const TOPICS=['Where does your water purifier\'s waste water go?','How does a pressure cooker whistle know when to blow?','How does an LPG cylinder reach your flat?','What is inside a ceiling fan?','How is a ₹20 packet of chips priced?','What is inside your Wi-Fi router?','How does an inverter battery keep the lights on?','How does toothpaste come out with stripes?','What happens to your Swiggy order in the first 60 seconds?','Why is the outdoor part of an AC so loud?','How does a UPI payment reach the shop owner?','What is inside a power bank?','How does a cement mixer truck stop the cement from setting?','How does a Goa fish market price the morning catch?','How does your local bakery make money on ₹10 pav?','How does a feni distillery work?','How does a cashew factory get the nut out of the shell?','How does a ship park at a port?','How does your fridge stay cold?','What is inside a ₹99 earphone vs a ₹9,999 one?','How does a petrol pump know how much it filled?','How does a lift know which floor to stop at?'];
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const dayNum=Math.floor(new Date(today()).getTime()/864e5);
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem('sc_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('sc_'+k,JSON.stringify(v))}catch(e){}}};
+
+let draft=ls.get('draft',{topic:'',parts:{}});
+let tIdx=dayNum%TOPICS.length;
+if(!draft.topic)draft.topic=TOPICS[tIdx];
+let scripts=[]; // {id,date,topic,parts,fb}
+let db=null,uid=null,sample=null,dict=null;
+
+// ---------- topic ----------
+function showTopic(){$('#topic').textContent=draft.topic}
+$('#newTopic').onclick=()=>{tIdx=(tIdx+1)%TOPICS.length;draft.topic=TOPICS[tIdx];$('#ownBox').hidden=true;save();showTopic()};
+$('#ownBtn').onclick=()=>{$('#ownBox').hidden=false;$('#ownIn').value='';$('#ownIn').focus()};
+$('#ownIn').oninput=e=>{draft.topic=e.target.value.trim()||TOPICS[tIdx];save();showTopic()};
+$('#dayBtn').onclick=()=>{draft.topic='A small moment from my day that changed how I see something';$('#ownBox').hidden=true;save();showTopic()};
+
+// ---------- writer ----------
+$('#steps').innerHTML=STEPS.map((s,i)=>`<div class="step"><h3><i>${i+1}</i>${s.n}<button class="mic" data-mic="${s.k}" hidden>Say it</button></h3><div class="hint">${s.h}</div><textarea id="f_${s.k}" rows="${s.k==='how'?4:2}" placeholder="${esc(s.ph)}"></textarea></div>`).join('');
+STEPS.forEach(s=>{const t=$('#f_'+s.k);t.value=draft.parts[s.k]||'';t.oninput=()=>{draft.parts[s.k]=t.value;save();live()}});
+function save(){ls.set('draft',draft)}
+function fullText(p=draft.parts){return STEPS.map(s=>(p[s.k]||'').trim()).filter(Boolean).join('\n')}
+function live(){
+  const txt=fullText(),words=txt.split(/\s+/).filter(Boolean).length,secs=Math.round(words/2.5);
+  const andThen=(txt.match(/\band then\b/gi)||[]).length,joins=(txt.match(/\b(but|so|par|isliye|lekin)\b/gi)||[]).length;
+  const filled=STEPS.filter(s=>(draft.parts[s.k]||'').trim()).length;
+  $('#live').innerHTML=`<span><b>${filled}/6</b> steps</span><span><b>${words}</b> words ≈ <b>${secs}s</b> ${secs>70?'<span class="flag">too long, cut</span>':secs&&secs<20?'<span class="flag">very short</span>':''}</span><span><b>${joins}</b> but/so</span>${andThen?`<span class="flag">${andThen}× "and then": swap for but/so</span>`:''}`;
+  $('#coach').disabled=filled<4;
+  $('#coachNote').textContent=filled<4?'Fill at least 4 steps to get coached.':'';
+}
+$('#clear').onclick=()=>{if(!fullText()||confirmBox()){draft.parts={};save();STEPS.forEach(s=>$('#f_'+s.k).value='');$('#result').hidden=true;live()}};
+let clearArmed=0;function confirmBox(){if(Date.now()-clearArmed<4000)return true;clearArmed=Date.now();$('#coachNote').textContent='Tap "Start over" again to clear this script.';return false}
+
+// ---------- read aloud ----------
+let tStart=0,tTimer=null;
+$('#aloud').onclick=()=>{const p=STEPS.map(s=>(draft.parts[s.k]||'').trim()).filter(Boolean);if(!p.length)return;
+  $('#pTxt').innerHTML=p.map(x=>`<p>${esc(x)}</p>`).join('');$('#prompter').classList.add('on');$('#pClock').textContent='0:00';$('#pGo').textContent='Start'};
+$('#pGo').onclick=()=>{if(tTimer){clearInterval(tTimer);tTimer=null;$('#pGo').textContent='Start';return}
+  tStart=Date.now();$('#pGo').textContent='Stop';tTimer=setInterval(()=>{const s=Math.floor((Date.now()-tStart)/1000);$('#pClock').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},250)};
+$('#pClose').onclick=()=>{clearInterval(tTimer);tTimer=null;$('#prompter').classList.remove('on')};
+
+// ---------- coach ----------
+$('#coach').onclick=async()=>{
+  if(!sample){webCoach();return}
+  const parts={...draft.parts},topic=draft.topic,btn=$('#coach');
+  btn.disabled=true;btn.textContent='Coach is reading…';$('#coachNote').textContent='';
+  const script=STEPS.map(s=>`${s.n.toUpperCase()}: ${(parts[s.k]||'(empty)').trim()}`).join('\n');
+  const prompt=`You are a storytelling coach for short vertical videos (Instagram reels and YouTube Shorts, 30-60 seconds).
+The creator makes reels that go inside businesses and everyday things in India ("how does this work / what's inside / how does this place make money"). He may write in English, Hindi or Hinglish. He is learning storytelling.
+Judge this script honestly. Use VERY simple English, short sentences, no jargon. Be kind but direct. Quote his exact words when you point at a line.
+
+Topic: ${topic}
+Script:
+${script}
+
+Score each part 1-10:
+- Hook: would a stranger stop scrolling in the first 3 seconds?
+- Tension: is there a real "but" (problem or mystery) that makes them need the answer?
+- Flow: do lines connect with "but"/"so" so each line pulls to the next (not "and then", not a list)?
+- Specifics: real names, numbers, places, sounds instead of general words?
+- Twist: is there something unexpected?
+- Ending: does the last line land a meaning or feeling instead of just stopping?
+
+Return ONLY JSON:
+{"score": overall 1-10,
+ "parts": [{"name":"Hook","score":n,"note":"one short sentence"}, ... same for Tension, Flow, Specifics, Twist, Ending],
+ "boring_line": "the exact line from the script where a viewer would most likely scroll away",
+ "why_boring": "one short sentence",
+ "fix": "a rewrite of that line, in his language style",
+ "better_hook": "one stronger opening line for this topic, in his language style",
+ "and_then": ["exact phrases where lines join like a list instead of but/so; empty list if none"],
+ "good": "the one best thing he did, one sentence",
+ "tip": "one thing to practise in the next script, one sentence"}
+If a fact in the script sounds wrong or unchecked, mention it in "tip".`;
+  try{
+    const fb=await sample.json(prompt,{modelTier:'default',cache:false});
+    showFeedback(fb,parts);
+    const rec={id:String(Date.now()),date:today(),topic,parts,fb};
+    scripts.unshift(rec);renderHistory();stats();
+    await store(rec);
+  }catch(e){
+    $('#coachNote').textContent=e&&e.code==='rate_limited'?'The coach is busy. Wait a minute and try again.':e&&e.code==='not_granted'?'The coach needs your OK to use Claude. Tap Coach me again to allow it.':'The coach could not answer this time. Try again in a moment.';
+  }finally{btn.textContent='Coach me';btn.disabled=false}
+};
+function n(x){x=Number(x);return isFinite(x)?Math.max(0,Math.min(10,Math.round(x))):0}
+function showFeedback(fb,parts){
+  const r=$('#result');r.hidden=false;
+  const ps=Array.isArray(fb.parts)?fb.parts:[];
+  const at=Array.isArray(fb.and_then)?fb.and_then.filter(Boolean):[];
+  r.innerHTML=`<div class="score"><div class="big">${n(fb.score)}<span style="font-size:26px;color:var(--dim)">/10</span></div><div><h2 style="font-size:22px">Coach's notes</h2><div class="muted">${esc(fb.good)}</div></div></div>
+   <div style="margin-top:12px">${ps.map(p=>`<div class="bar"><span>${esc(p.name)}</span><span class="t"><i style="width:${n(p.score)*10}%"></i></span><b>${n(p.score)}</b><small>${esc(p.note)}</small></div>`).join('')}</div>
+   <h3 style="margin-top:18px;font-size:18px">Where people would scroll away</h3>
+   <div class="quote">${esc(fb.boring_line)}</div><p class="muted" style="margin:4px 0">${esc(fb.why_boring)}</p>
+   <div class="label" style="margin-top:10px">Try this instead</div><div class="quote good">${esc(fb.fix)}</div>
+   <h3 style="margin-top:18px;font-size:18px">A stronger hook</h3><div class="quote good">${esc(fb.better_hook)}</div>
+   ${at.length?`<h3 style="margin-top:18px;font-size:18px">Lines that feel like a list</h3>${at.map(a=>`<div class="quote">${esc(a)}</div>`).join('')}<p class="muted">Join these with "but" or "so".</p>`:''}
+   <h3 style="margin-top:18px;font-size:18px">Practise next time</h3><p style="margin:6px 0 0">${esc(fb.tip)}</p>
+   <div class="row" style="margin-top:16px"><button id="useHook">Use the stronger hook</button><button id="useFix">Use the fix</button></div>`;
+  $('#useHook').onclick=()=>{draft.parts.hook=String(fb.better_hook||'');$('#f_hook').value=draft.parts.hook;save();live();$('#writer').scrollIntoView({behavior:'smooth'})};
+  $('#useFix').onclick=()=>{const bl=String(fb.boring_line||'').trim(),fx=String(fb.fix||'');let done=false;
+    for(const s of STEPS){const v=draft.parts[s.k]||'';if(bl&&v.includes(bl)){draft.parts[s.k]=v.replace(bl,fx);$('#f_'+s.k).value=draft.parts[s.k];done=true;break}}
+    if(!done)$('#coachNote').textContent='Could not find that exact line. Copy the fix in by hand.';save();live();$('#writer').scrollIntoView({behavior:'smooth'})};
+  r.scrollIntoView({behavior:'smooth'});
+}
+
+// ---------- website coach: copy prompt, paste into Gemini / Claude ----------
+async function webCoach(){
+  const parts={...draft.parts},topic=draft.topic;
+  const script=STEPS.map(s=>`${s.n.toUpperCase()}: ${(parts[s.k]||'(empty)').trim()}`).join('\n');
+  const prompt=`You are a storytelling coach for short vertical videos (Instagram reels and YouTube Shorts, 30-60 seconds). I make reels that go inside businesses and everyday things in India. I may write in English, Hindi or Hinglish. I am learning storytelling.
+Judge my script honestly. Use VERY simple English, short sentences, no jargon. Be kind but direct. Quote my exact words.
+
+Topic: ${topic}
+Script:
+${script}
+
+Answer with these headings:
+1. Score out of 10
+2. Each part out of 10 with one short note: Hook (would a stranger stop in 3 seconds?), Tension (is there a real "but"?), Flow (do lines join with but/so, not "and then"?), Specifics (real names, numbers, places?), Twist (anything unexpected?), Ending (does the last line land?)
+3. Where people would scroll away: quote the exact line and say why in one sentence
+4. Try this instead: rewrite that line in my style
+5. A stronger hook: one better first line
+6. Best thing I did: one sentence
+7. Practise next time: one sentence (also flag any fact that sounds wrong)`;
+  let ok=false;try{await navigator.clipboard.writeText(prompt);ok=true}catch(e){}
+  const rec={id:String(Date.now()),date:today(),topic,parts,fb:null};scripts.unshift(rec);renderHistory();stats();ls.set('scripts',scripts.slice(0,200));
+  const r=$('#result');r.hidden=false;
+  r.innerHTML=`<h2 style="font-size:22px">${ok?'Copied. Now paste it into your AI coach.':'Copy this, then paste it into your AI coach.'}</h2>
+   <p class="muted" style="margin:6px 0 12px">Your script and the coach's instructions are on your clipboard. Paste into Gemini or Claude and send. Your script is saved below.</p>
+   <div class="row"><a class="btnl" href="https://gemini.google.com/app" target="_blank" rel="noopener">Open Gemini</a><a class="btnl" href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude</a></div>
+   ${ok?'':`<textarea readonly rows="8" style="margin-top:12px">${esc(prompt)}</textarea>`}
+   <p class="muted" style="margin-top:14px">Then fix the line it points at, and tap "Read it aloud" to practise.</p>`;
+  r.scrollIntoView({behavior:'smooth'});
+}
+
+// ---------- history + stats ----------
+function renderHistory(){
+  if(!scripts.length){$('#history').innerHTML='<p class="muted">Your coached scripts will show here.</p>';return}
+  $('#history').innerHTML=scripts.slice(0,60).map((s,i)=>`<div class="hist"><div class="row"><div><div class="label">${esc(s.date)}</div><b>${esc(s.topic)}</b></div><span class="pill">${s.fb?n(s.fb.score)+'/10':'saved'}</span></div>
+   <details><summary class="muted">Open script and notes</summary>${STEPS.map(st=>s.parts&&s.parts[st.k]?`<p style="margin:8px 0 0"><span class="label">${st.n}:</span> ${esc(s.parts[st.k])}</p>`:'').join('')}
+   ${s.fb?`<div class="quote" style="margin-top:10px">${esc(s.fb.boring_line)}</div><div class="quote good">${esc(s.fb.fix)}</div><p class="muted">${esc(s.fb.tip)}</p>`:''}
+   <button data-again="${i}" style="margin-top:8px">Rewrite this one</button></details></div>`).join('');
+  document.querySelectorAll('[data-again]').forEach(b=>b.onclick=()=>{const s=scripts[+b.dataset.again];draft={topic:s.topic,parts:{...s.parts}};save();showTopic();STEPS.forEach(st=>$('#f_'+st.k).value=draft.parts[st.k]||'');live();$('#writer').scrollIntoView({behavior:'smooth'})});
+}
+function stats(){
+  const days=new Set(scripts.map(s=>s.date));let streak=0;const d=new Date();
+  if(!days.has(today()))d.setDate(d.getDate()-1);
+  for(;;){const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(days.has(k)){streak++;d.setDate(d.getDate()-1)}else break}
+  const scored=scripts.filter(s=>s.fb),last=scored.slice(0,5).map(s=>n(s.fb.score)),avg=last.length?(last.reduce((a,b)=>a+b,0)/last.length).toFixed(1):'-';
+  const first=scored.slice(-5).map(s=>n(s.fb.score)),favg=first.length?first.reduce((a,b)=>a+b,0)/first.length:0;
+  const up=scored.length>=8&&avg!=='-'?(avg-favg).toFixed(1):null;
+  $('#stats').innerHTML=`<div class="stat"><b>${streak}</b><span>day streak</span></div><div class="stat"><b>${scripts.length}</b><span>scripts</span></div><div class="stat"><b>${avg}</b><span>avg score, last 5</span></div>${up!==null?`<div class="stat"><b>${up>0?'+':''}${up}</b><span>vs your first 5</span></div>`:''}`;
+}
+async function store(rec){
+  if(db&&uid){try{await db.doc('data/users/'+uid+'/scripts/'+rec.id).set(rec);return}catch(e){}}
+  ls.set('scripts',scripts.slice(0,200));
+}
+
+// ---------- start ----------
+showTopic();live();
+scripts=ls.get('scripts',[]);renderHistory();stats();
+(async()=>{
+  try{sample=await claude.use('sample')}catch(e){}
+  try{dict=await claude.use('dictation')}catch(e){}
+  if(dict){document.querySelectorAll('[data-mic]').forEach(b=>{b.hidden=false;b.onclick=()=>mic(b)})}
+  else if(window.SpeechRecognition||window.webkitSpeechRecognition){document.querySelectorAll('[data-mic]').forEach(b=>{b.hidden=false;b.onclick=()=>webMic(b)})}
+  try{
+    const u=await claude.use('user');db=await claude.use('db');uid=u?await u.id():null;
+    if(db&&uid){
+      const snap=await db.collection('data/users/'+uid+'/scripts').get();
+      const fromDb=snap.docs.map(d=>d.data());
+      const local=ls.get('scripts',[]);const ids=new Set(fromDb.map(s=>s.id));
+      for(const s of local)if(!ids.has(s.id)){try{await db.doc('data/users/'+uid+'/scripts/'+s.id).set(s);fromDb.push(s)}catch(e){}}
+      scripts=fromDb.sort((a,b)=>b.id.localeCompare(a.id));renderHistory();stats();
+    }
+  }catch(e){}
+})();
+
+// ---------- phone mic on the website (browser speech) ----------
+let rec=null;
+function webMic(b){
+  if(rec){rec.stop();return}
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition,k=b.dataset.mic,t=$('#f_'+k);let base=t.value;
+  rec=new SR();rec.lang='en-IN';rec.interimResults=true;rec.continuous=true;
+  rec.onresult=e=>{let fin='',mid='';for(let i=e.resultIndex;i<e.results.length;i++){const x=e.results[i];if(x.isFinal)fin+=x[0].transcript;else mid+=x[0].transcript}
+    if(fin){base=(base?base+' ':'')+fin.trim();draft.parts[k]=base;save();live()}t.value=base+(mid?' '+mid:'')};
+  rec.onend=()=>{rec=null;b.classList.remove('on');b.textContent='Say it';t.value=base};
+  rec.onerror=()=>{};
+  try{rec.start();b.classList.add('on');b.textContent='Stop'}catch(e){rec=null}
+}
+
+// ---------- dictation ----------
+let micK=null,micBase='',micOn=false,wired=false;
+function mic(b){
+  if(micOn){dict.stop().catch(()=>{});return}
+  micK=b.dataset.mic;micBase=$('#f_'+micK).value;
+  if(!wired){wired=true;
+    dict.onPartial(({text})=>{if(micK)$('#f_'+micK).value=(micBase?micBase+' ':'')+text});
+    dict.onFinal(({text})=>{if(!micK)return;micBase=(micBase?micBase+' ':'')+text;$('#f_'+micK).value=micBase;draft.parts[micK]=micBase;save();live()});
+    dict.onState(({state})=>{micOn=state==='listening';document.querySelectorAll('[data-mic]').forEach(x=>{const on=micOn&&x.dataset.mic===micK;x.classList.toggle('on',on);x.textContent=on?'Stop':'Say it'})});
+  }
+  dict.start().catch(e=>{if(e&&e.code==='not_granted')document.querySelectorAll('[data-mic]').forEach(x=>x.hidden=true)});
+}
+}
+</script></body></html>
