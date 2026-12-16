@@ -1732,6 +1732,18 @@
         "Make it again from zero (new shots)",
         "Drop it, keep the other reels"
       ]
+    },
+    {
+      "id": "qqm0sga",
+      "kind": "choice",
+      "question": "Slowcation 2.0 v2 = your 9 notes done. Refresh :3175. Render the final?",
+      "context": "Raavi head at 34 s: no other framing exists, left as is",
+      "from": "Slowcation 2.0 Goa",
+      "time": "2026-12-16T23:24:04+05:30",
+      "options": [
+        "OK, render final",
+        "I have more notes"
+      ]
     }
   ]
 }
