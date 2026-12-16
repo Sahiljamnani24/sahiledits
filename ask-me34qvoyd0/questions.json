@@ -1744,6 +1744,18 @@
         "OK, render final",
         "I have more notes"
       ]
+    },
+    {
+      "id": "quv9wtr",
+      "kind": "choice",
+      "question": "Swakaash Cave 'Imagine' reel: you didn't like it. What now?",
+      "context": "4th try on this one. The Home 'Outside vs inside' question is also waiting",
+      "from": "Swakaash reels",
+      "time": "2026-12-16T23:43:12+05:30",
+      "options": [
+        "Make a new one, new idea (not the same reference)",
+        "Drop it"
+      ]
     }
   ]
 }
