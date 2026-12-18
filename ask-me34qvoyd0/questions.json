@@ -1768,39 +1768,6 @@
         "Yes, re-grade + replace both",
         "No, leave them"
       ]
-    },
-    {
-      "id": "qlwvsyw",
-      "kind": "pick",
-      "question": "Home 'Nobody tells': which song? (the old one is out)",
-      "context": "17 s each, the part that plays under the reel. Cuts land on the beat of C best.",
-      "from": "Home Nobody tells v3",
-      "time": "2026-12-18T15:30:46+05:30",
-      "items": [
-        {
-          "type": "video",
-          "url": "m/qlwvsyw/1.mp4",
-          "poster": "m/qlwvsyw/1.jpg",
-          "label": "Men I Trust - Show Me How"
-        },
-        {
-          "type": "video",
-          "url": "m/qlwvsyw/2.mp4",
-          "poster": "m/qlwvsyw/2.jpg",
-          "label": "Mild High Club - Homage"
-        },
-        {
-          "type": "video",
-          "url": "m/qlwvsyw/3.mp4",
-          "poster": "m/qlwvsyw/3.jpg",
-          "label": "Bahamas - All The Time"
-        }
-      ],
-      "options": [
-        "Men I Trust - Show Me How",
-        "Mild High Club - Homage",
-        "Bahamas - All The Time"
-      ]
     }
   ]
 }
