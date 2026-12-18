@@ -1770,30 +1770,6 @@
       ]
     },
     {
-      "id": "qh3ix1b",
-      "kind": "pick",
-      "question": "Home A-B-C reel: which first shot?",
-      "context": "Old one was the red steps. These are the best I have on the Mac. If neither is great: plug in the Expansion hard drive and tap Other, I will find a better one from your new shoot.",
-      "from": "Home A-B-C reel",
-      "time": "2026-12-18T15:24:02+05:30",
-      "items": [
-        {
-          "type": "image",
-          "url": "m/qh3ix1b/1.jpg",
-          "label": "Lit house at dusk (15 Dec shoot)"
-        },
-        {
-          "type": "image",
-          "url": "m/qh3ix1b/2.jpg",
-          "label": "Old roof in the trees"
-        }
-      ],
-      "options": [
-        "Lit house at dusk (15 Dec shoot)",
-        "Old roof in the trees"
-      ]
-    },
-    {
       "id": "qlwvsyw",
       "kind": "pick",
       "question": "Home 'Nobody tells': which song? (the old one is out)",
