@@ -1794,18 +1794,6 @@
       ]
     },
     {
-      "id": "qb9ke05",
-      "kind": "choice",
-      "question": "Home 'Nobody tells': for the lighter, natural grade I need the raw footage. Can you plug in the Expansion hard drive?",
-      "context": "Without it I fix the grade on the already-graded copies (a bit less clean)",
-      "from": "Home Nobody tells v3",
-      "time": "2026-12-18T15:25:45+05:30",
-      "options": [
-        "Plugged in",
-        "Can't now, use Mac copies"
-      ]
-    },
-    {
       "id": "qlwvsyw",
       "kind": "pick",
       "question": "Home 'Nobody tells': which song? (the old one is out)",
