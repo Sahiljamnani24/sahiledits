@@ -1768,6 +1768,39 @@
         "Yes, re-grade + replace both",
         "No, leave them"
       ]
+    },
+    {
+      "id": "qczoxg6",
+      "kind": "pick",
+      "question": "Home 'Nobody tells': which NEW song? (Bahamas and the other 2 are out)",
+      "context": "17 s each = the part under the reel. Jungle is in the reel for now.",
+      "from": "Home Nobody tells v4",
+      "time": "2026-12-18T16:15:48+05:30",
+      "items": [
+        {
+          "type": "video",
+          "url": "m/qczoxg6/1.mp4",
+          "poster": "m/qczoxg6/1.jpg",
+          "label": "Jungle - Back On 74"
+        },
+        {
+          "type": "video",
+          "url": "m/qczoxg6/2.mp4",
+          "poster": "m/qczoxg6/2.jpg",
+          "label": "Glass Animals - Gooey"
+        },
+        {
+          "type": "video",
+          "url": "m/qczoxg6/3.mp4",
+          "poster": "m/qczoxg6/3.jpg",
+          "label": "Still Woozy - Goodie Bag"
+        }
+      ],
+      "options": [
+        "Jungle - Back On 74",
+        "Glass Animals - Gooey",
+        "Still Woozy - Goodie Bag"
+      ]
     }
   ]
 }
