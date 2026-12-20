@@ -1798,6 +1798,19 @@
         "B Tie guy",
         "C Potato"
       ]
+    },
+    {
+      "id": "q7f3kfo",
+      "kind": "choice",
+      "question": "Finance channel name?",
+      "context": "All 3 handles were free on 21 Dec. My pick: Sus Economics.",
+      "from": "finance channel",
+      "time": "2026-12-21T00:19:42+05:30",
+      "options": [
+        "Sus Economics",
+        "Don't Panic Money",
+        "It's Fine Economics"
+      ]
     }
   ]
 }
