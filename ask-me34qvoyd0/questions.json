@@ -1768,6 +1768,36 @@
         "Yes, re-grade + replace both",
         "No, leave them"
       ]
+    },
+    {
+      "id": "qqrvwrp",
+      "kind": "pick",
+      "question": "Finance channel: which host?",
+      "context": "The cartoon of you in every video. Part 1 is drawn with A for now.",
+      "from": "finance channel",
+      "time": "2026-12-21T00:19:34+05:30",
+      "items": [
+        {
+          "type": "image",
+          "url": "m/qqrvwrp/1.jpg",
+          "label": "A Chai guy"
+        },
+        {
+          "type": "image",
+          "url": "m/qqrvwrp/2.jpg",
+          "label": "B Tie guy"
+        },
+        {
+          "type": "image",
+          "url": "m/qqrvwrp/3.jpg",
+          "label": "C Potato"
+        }
+      ],
+      "options": [
+        "A Chai guy",
+        "B Tie guy",
+        "C Potato"
+      ]
     }
   ]
 }
