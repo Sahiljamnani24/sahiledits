@@ -1823,6 +1823,18 @@
         "Brand Account on my personal Gmail",
         "A brand-new Gmail"
       ]
+    },
+    {
+      "id": "qnitmes",
+      "kind": "choice",
+      "question": "Part 1 (47 s) is open in Chrome at localhost:3210. Look OK?",
+      "context": "Temp robot voice for timing. Your phone recording replaces it.",
+      "from": "finance channel",
+      "time": "2026-12-21T00:19:49+05:30",
+      "options": [
+        "Yes, build Parts 2-6 this way",
+        "Change something (I'll type it)"
+      ]
     }
   ]
 }
