@@ -1870,7 +1870,12 @@
       "options": [
         "Yes, add it",
         "No"
-      ]
+      ],
+      "answered": {
+        "answer": "Yes, add it",
+        "text": "",
+        "time": "2026-12-21T14:10:15.310Z"
+      }
     }
   ]
 }
