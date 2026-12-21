@@ -1846,7 +1846,12 @@
       "options": [
         "Still no logo",
         "Add the logo (I'll send the file)"
-      ]
+      ],
+      "answered": {
+        "answer": "other",
+        "text": "Leave that a we don't have the logo. We will not change anything in that",
+        "time": "2026-12-21T14:16:38.057Z"
+      }
     },
     {
       "id": "qvk7ps5",
