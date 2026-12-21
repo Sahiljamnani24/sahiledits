@@ -1901,6 +1901,18 @@
         "Keep v4 for now (has the CTA)",
         "Wait for the remake"
       ]
+    },
+    {
+      "id": "q3mr9ez",
+      "kind": "choice",
+      "question": "Sneha can't tell her notes are done. Add a 'Done' column next to her remarks in the sheet (e.g. 'Done 10 Dec, new file linked')?",
+      "context": "",
+      "from": "Sneha remarks",
+      "time": "2026-12-21T19:20:43+05:30",
+      "options": [
+        "Yes, add it",
+        "No"
+      ]
     }
   ]
 }
