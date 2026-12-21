@@ -1889,6 +1889,18 @@
         "Still no logo",
         "Add the logo (I'll send the file)"
       ]
+    },
+    {
+      "id": "qvk7ps5",
+      "kind": "choice",
+      "question": "'Send this' (Airbnb): the sheet links v4 with 'Book your Goa stay now.' You did not like v4; the remake waits for your Sony shoot. What should Sneha post?",
+      "context": "",
+      "from": "Sneha remarks",
+      "time": "2026-12-21T19:20:40+05:30",
+      "options": [
+        "Keep v4 for now (has the CTA)",
+        "Wait for the remake"
+      ]
     }
   ]
 }
