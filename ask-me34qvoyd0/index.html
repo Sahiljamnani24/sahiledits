@@ -57,6 +57,7 @@ textarea:focus-visible,button:focus-visible{outline:2px solid var(--rec);outline
 .done .q{font-size:1.3rem}
 .ans{font-weight:600;color:var(--ok)}
 .ans span{color:var(--text);font-weight:500}
+.skip{align-self:stretch;min-height:46px;background:none;border:1px solid var(--muted);color:var(--muted);font-weight:500}
 .change{align-self:flex-start;background:none;color:var(--muted);text-decoration:underline;padding:0;min-height:32px;font-weight:500}
 .sent{font-weight:600;color:var(--ok);font-size:1.05rem}
 .err{color:var(--rec);font-size:.9rem}
@@ -80,6 +81,8 @@ details summary{cursor:pointer;color:var(--muted);font-family:var(--mono);font-s
 </main>
 <script>
 const TOPIC = "sahil-ans-86pwckswsg1hrg9i", QTOPIC = "sahil-q-xgxl06hfhjdsxh2l";
+// ntfy.sh blocks sends from web pages since Dec 2026, so answers go through our own relay (Cloud Run ask-relay).
+const RELAY = "https://ask-relay-1013977539156.asia-southeast1.run.app/";
 const $ = s => document.querySelector(s);
 const store = {
   get(){ try { return JSON.parse(localStorage.getItem("askSent2") || "{}"); } catch(e){ return {}; } },
@@ -106,8 +109,10 @@ async function ntfy(topic){
 
 async function post(qid, answer, text){
   const body = JSON.stringify({qid, answer, text, time: new Date().toISOString()});
-  const r = await fetch("https://ntfy.sh/" + TOPIC, {method:"POST", body});
-  if(!r.ok) throw new Error("HTTP " + r.status);
+  for(const url of [RELAY + TOPIC, "https://ntfy.sh/" + TOPIC]){
+    try { const r = await fetch(url, {method:"POST", body}); if(r.ok) return; } catch(e){}
+  }
+  throw new Error("not sent");
 }
 
 function lock(card, on){ card.querySelectorAll("button:not(.change),textarea").forEach(b => b.disabled = on); }
@@ -184,6 +189,7 @@ function openCard(q){
     c.appendChild(o);
     c.appendChild(otherBox(c, q, "None of these / tell me more"));
   }
+  const sk = el("button","skip","Skip this question"); sk.onclick = () => send(c, q, "Skipped", ""); c.appendChild(sk);
   if(q.answered){ const x = el("button","change","Cancel"); x.onclick = () => { reopen.delete(q.id); render(lastQs); }; c.appendChild(x); }
   return c;
 }
