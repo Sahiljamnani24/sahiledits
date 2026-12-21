@@ -1837,48 +1837,6 @@
       ]
     },
     {
-      "id": "q9r9kf5",
-      "kind": "pick",
-      "question": "Swakaash Home 'Nobody tells' reel: which new text? (Cave reel keeps the old one)",
-      "context": "Only the opening text changes. Same font, size, place. Shots and music stay.",
-      "from": "Swakaash Home H6",
-      "time": "2026-12-21T19:17:35+05:30",
-      "items": [
-        {
-          "type": "image",
-          "url": "m/q9r9kf5/1.jpg",
-          "label": "1 Hidden in the jungle"
-        },
-        {
-          "type": "image",
-          "url": "m/q9r9kf5/2.jpg",
-          "label": "2 Slow mornings"
-        },
-        {
-          "type": "image",
-          "url": "m/q9r9kf5/3.jpg",
-          "label": "3 Forget the busy beaches"
-        },
-        {
-          "type": "image",
-          "url": "m/q9r9kf5/4.jpg",
-          "label": "4 Tucked in the trees"
-        },
-        {
-          "type": "image",
-          "url": "m/q9r9kf5/5.jpg",
-          "label": "5 The Goa most never see"
-        }
-      ],
-      "options": [
-        "1 Hidden in the jungle",
-        "2 Slow mornings",
-        "3 Forget the busy beaches",
-        "4 Tucked in the trees",
-        "5 The Goa most never see"
-      ]
-    },
-    {
       "id": "qpwzd92",
       "kind": "choice",
       "question": "Sneha's sheet still says 'add logo' on 4 Nov circle reels (Glimpse, Retreats, Find your people, Stay sane). On 12 Dec you said no logo. Still no logo?",
