@@ -1886,6 +1886,18 @@
         "text": "",
         "time": "2026-12-21T14:10:15.310Z"
       }
+    },
+    {
+      "id": "q0827d0",
+      "kind": "choice",
+      "question": "Please type your Mac password in the Finder window on your Mac (maybe twice). Tap when done.",
+      "context": "It brings one last podcast (Likhit) back from the Bin. Don't unplug the drive or empty the Bin before this.",
+      "from": "Paras drive handover",
+      "time": "2026-12-23T20:08:37+05:30",
+      "options": [
+        "Done",
+        "I can't see the window"
+      ]
     }
   ]
 }
